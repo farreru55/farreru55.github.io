@@ -304,14 +304,12 @@ a:hover {
 }
 
 .project-card-tech {
-  font-size: 0.8rem;
-  font-weight: 600;
+  font-size: 0.85rem;
+  font-weight: 500;
   color: var(--text-secondary);
-  background: var(--bg-color);
-  padding: 6px 12px;
-  border-radius: 20px;
-  border: 1px solid var(--border-color);
-  align-self: flex-start;
+  width: 100%;
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
 }
 
 /* Carousel Modal */
