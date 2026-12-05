@@ -210,35 +210,29 @@ a:hover {
 .project-list {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 32px;
 }
 
 .project-item {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 20px;
-  border-radius: 12px;
-  border: 1px solid transparent;
+  gap: 4px;
+  padding: 0 0 0 20px;
+  border-left: 2px solid var(--border-color);
   background: transparent;
   transition: var(--transition-smooth);
 }
 
 .project-item:hover {
-  background: var(--card-bg);
-  border-color: var(--border-color);
-  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.04);
-  transform: translateY(-2px);
+  border-left-color: var(--accent-color);
+  padding-left: 24px;
 }
 
 .project-header h3 {
   font-size: 1.1rem;
   font-weight: 600;
   transition: var(--transition-smooth);
-}
-
-.project-item:hover .project-header h3 {
-  color: var(--accent-color);
 }
 
 .project-header a {
