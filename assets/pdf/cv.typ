@@ -4,7 +4,7 @@
 )
 
 #set text(
-  font: "Inter 18pt",
+  font: "Noto Serif",
   size: 9.5pt,
   fill: rgb("#111111"),
 )
@@ -47,8 +47,7 @@
     #v(2pt)
     Information Systems Student | Developer \
     #v(2pt)
-    +62 857-4880-7212 | #link("mailto:farrelendra15@gmail.com")[farrelendra15\@gmail.com] | #link("https://farreru55.github.io")[farreru55.github.io]  \  Mojokerto, East
-    Java, Indonesia
+    +62 857-4880-7212 | #link("mailto:farrelendra15@gmail.com")[farrelendra15\@gmail.com] | #link("https://farreru55.github.io")[farreru55.github.io]  \  Mojokerto, East Java, Indonesia
   ],
   align(right)[
     #box(clip: true, radius: 50%, image("../img/farreru-compress.png", width: 2.5cm))
@@ -57,12 +56,15 @@
 
 // --- SUMMARY ---
 #cv-section("Summary")
-Information Systems student at Universitas Dinamika with a focus on modern web architectures and Linux-based system administration. Currently Chairperson of the Student Association (HMSI 2026), leading R&D initiatives and academic projects to enhance competence of Information Systems Students. Seeking opportunities in fullstack development and IT system administration.
+An Information Systems student at Dinamika University focused on modern web architecture and Linux-based system administration. Currently serving as Chairperson of the Information Systems Student Association (HMSI) for 2026, leading R&D initiatives and academic projects to strengthen students' competencies. Seeking opportunities in full-stack development and IT systems administration.
 
 // --- EXPERIENCE ---
 #cv-section("Experience")
+#entry("SQL Laboratory Teaching Assistant", "08/2026 – Present", "DINAMIKA UNIVERSITY")
+- Teach students practical MySQL query writing, covering joins, subqueries, stored procedures, and other SQL topics.
+
 #entry("Computer & Laptop Technician", "07/2023 – 12/2023", "MEDIATAMA KOMPUTER - INTERNSHIP")
-- Diagnosed and repaired 15+ devices per month (PC, laptops, printers) with average turnaround under 3 days.
+- Diagnosed and repaired 15+ devices per month (PCs, laptops, and printers), with an average turnaround time of under 3 days.
 - Assisted in network cabling and hardware installations for small business clients.
 - Documented repair logs and communicated service updates directly to customers.
 
@@ -71,29 +73,46 @@ Information Systems student at Universitas Dinamika with a focus on modern web a
 #entry(
   "Bachelor of Information Systems",
   "08/2024 – Present",
-  [UNIVERSITAS DINAMIKA - UNIVERSITY | #text(weight: "semibold", style: "normal", fill: rgb("#111111"))[GPA: 4.00/4.00]],
+  [DINAMIKA UNIVERSITY | #text(weight: "semibold", style: "normal", fill: rgb("#111111"))[GPA: 4.00/4.00]],
 )
-- Maintaining a perfect academic record (4.00 GPA) while technical projects and leadership roles.
+- Maintaining a perfect academic record (4.00 GPA) while completing technical projects and taking on leadership roles.
 - Relevant coursework: Software Engineering, Database Systems, Network Security.
 
-#entry("Computer & Network Engineering", "07/2021 – 05/2024", "SMK TAMANSISWA MOJOKERTO - VOCATIONAL SCHOOL")
+#entry("Computer & Network Engineering", "07/2021 – 05/2024", "TAMANSISWA MOJOKERTO VOCATIONAL HIGH SCHOOL")
 - Ranked top 15 of 55+ participants in the provincial IT Network System Administration competition.
 - Active member of IT & Networking Club, hands-on practice in network configuration and computer assembly.
 
+// --- ACHIEVEMENTS ---
+#cv-section("Achievements")
+#entry(
+  "Bronze Medal - International Paper Competition of Intergalactic 2026",
+  "11/2026",
+  "STUDENT EXECUTIVE BOARD, FACULTY OF MATHEMATICS AND NATURAL SCIENCES, SURABAYA STATE UNIVERSITY (UNESA) - UNIVERSITY STUDENT CATEGORY",
+)
+- Awarded for the paper “Ignite the Future Through Youth Innovation and Sustainable Global Collaboration.”
+
+#entry(
+  "Bronze Medal - International Essay Competition FSB CUP 2026",
+  "12/2026",
+  "STUDENT SENATE, FACULTY OF LETTERS AND CULTURE, GORONTALO STATE UNIVERSITY",
+)
+- Recognized for outstanding achievement in the FSB CUP 2026 international essay competition.
+
+#pagebreak()
 // --- LEADERSHIP & ORGANIZATIONS ---
 #cv-section("Organizations")
-#entry("Chairperson", "01/2026 – Present", "HIMA S1 SISTEM INFORMASI (HMSI) - UNIVERSITAS DINAMIKA")
+#entry("Chairperson", "01/2026 – Present", "INFORMATION SYSTEMS STUDENT ASSOCIATION (HMSI) - DINAMIKA UNIVERSITY")
 - Directing organizational strategic planning and supervising 25+ members across internal divisions.
 - Designing and managing programs to enhance student competence in Information Systems.
 
-#entry("R&D Staff", "01/2025 – Present", "GERAKAN PEDULI SOSIAL - UNIVERSITAS DINAMIKA")
-- Going into the field to research what the community needs and working with the team to run social programs that fix local issues.
+#entry("R&D Staff", "01/2025 – Present", "SOCIAL CARE MOVEMENT - DINAMIKA UNIVERSITY")
+- Conducting field research to identify community needs and collaborating with the team to deliver programs that address local issues.
 
-#entry("R&D Staff", "01/2025 – 12/2025", "HIMA S1 SISTEM INFORMASI (HMSI)")
-- Contributed to the development of research programs and assisted in organizing events for Information Systems students.
+#entry("R&D Staff", "01/2025 – 12/2025", "INFORMATION SYSTEMS STUDENT ASSOCIATION (HMSI)")
+- Contributed to research initiatives and helped organize events for Information Systems students.
 
 #entry("Advisory Staff", "01/2025 – 12/2025", "MIGHTY ENGLISH COMMUNITY")
-- Providing suggestions and feedback to the committee for community development.
+- Provided recommendations and feedback to support the committee's development.
 
 // --- SKILLS ---
 #cv-section("Skills")
@@ -103,7 +122,7 @@ Information Systems student at Universitas Dinamika with a focus on modern web a
   [*Backend:* Laravel, PHP],
   [*Mobile:* Flutter, Android Java],
   [*Database:* MySQL, PostgreSQL, SQLite, Firebase],
-  [*Programming & Scripting:* Python, Bash, Java],
+  [*Programming & Scripting:* Python, Bash, Java, Rust],
   [*Tools:* Git & GitHub, VS Code, Android Studio, Figma, Microsoft Office],
   [*Server & DevOps:* Linux, Docker (containerization & deployment), Advanced server configuration],
 )
