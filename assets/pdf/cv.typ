@@ -9,33 +9,33 @@
   fill: rgb("#111111"),
 )
 
-#set par(justify: true, leading: 0.55em)
+#set par(justify: true, leading: 0.65em)
 #set list(indent: 1em)
 
 // Custom Section Header
 #let cv-section(title) = {
-  v(8pt)
+  v(10pt)
   text(weight: "bold", size: 11pt)[#upper(title)]
-  v(-4pt)
+  v(-3pt)
   line(length: 100%, stroke: 0.5pt + luma(150))
-  v(2pt)
+  v(4pt)
 }
 
 // Custom Entry Header
 #let entry(title, right-text, sub-title, sub-right-text: "") = {
-  v(2pt)
+  v(3pt)
   grid(
     columns: (1fr, auto),
     text(weight: "bold")[#title], text(weight: "medium")[#right-text],
   )
   if sub-title != "" {
-    v(-4pt)
+    v(-2pt)
     grid(
       columns: (1fr, auto),
       text(style: "normal", fill: rgb("#333333"))[#sub-title], text(weight: "bold")[#sub-right-text],
     )
   }
-  v(-1pt)
+  v(0pt)
 }
 
 // --- HEADER ---
@@ -98,7 +98,6 @@ An Information Systems student at Dinamika University focused on modern web arch
 )
 - Recognized for outstanding achievement in the FSB CUP 2026 international essay competition.
 
-#pagebreak()
 // --- LEADERSHIP & ORGANIZATIONS ---
 #cv-section("Organizations")
 #entry("Chairperson", "01/2026 – Present", "INFORMATION SYSTEMS STUDENT ASSOCIATION (HMSI) - DINAMIKA UNIVERSITY")
