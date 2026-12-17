@@ -4,230 +4,363 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Farrel Endra A. | Developer</title>
-
-  <!-- Inter Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- My CSS -->
+  <title>Farrel Endra A. | Developer Portal</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <div class="container">
-    <header class="header">
-      <a href="#" class="logo">farreru</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-      </button>
-      <nav class="nav nav-responsive" id="navMenu">
+  <div class="portal-wrapper">
+    <!-- Classic 2000s Portal Masthead -->
+    <header class="portal-header">
+      <div class="masthead-top">
+        <a href="index.html" class="portal-logo">
+          <span class="logo-badge">farreru</span>
+          <span class="logo-sub">.github.io</span>
+        </a>
+        <div class="masthead-welcome">
+          <p class="welcome-title">Welcome to Farrel Endra A.'s Web Portal!</p>
+          <p class="welcome-meta">Information Systems Student &amp; Developer | Dinamika University</p>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="navMenu">
+          Menu
+        </button>
+      </div>
+
+      <nav class="top-utility-bar nav-responsive" id="navMenu" aria-label="Primary navigation">
         <a href="#about">About</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
         <a href="#projects">Projects</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="projects.html">All Projects</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
         <a href="#experience">Experience</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="#education">Education</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
         <a href="#achievements">Achievements</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
         <a href="#skills">Skills</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
-    <main>
-      <section id="about" class="hero section">
-        <div class="hero-content">
-          <div class="about-header">
-            <h1 class="about-name">Hi, I'm Farrel Endra A.</h1>
-            <p class="subtitle about-subtitle">Information Systems Student & Developer</p>
-          </div>
+    <!-- 2-Column 2000s Portal Body -->
+    <div class="portal-layout">
+      <!-- Left Navigation & Quick Info Rail -->
+      <aside class="portal-sidebar" aria-label="Site directory and quick links">
+        <section class="side-box">
+          <h2 class="side-box-header side-box-header-gold">Site Directory</h2>
+          <ul class="dir-list">
+            <li><a href="#about">&gt; About Farrel</a></li>
+            <li><a href="#projects">&gt; Featured Projects</a></li>
+            <li><a href="projects.html">&gt; Full Project Archive</a></li>
+            <li><a href="#experience">&gt; Work Experience</a></li>
+            <li><a href="#education">&gt; Education</a></li>
+            <li><a href="#achievements">&gt; Achievements</a></li>
+            <li><a href="#skills">&gt; Technical Skills</a></li>
+            <li><a href="#contact">&gt; Contact Info</a></li>
+          </ul>
+        </section>
 
-          <p class="description">
-            Information Systems student at Dinamika University with a focus on modern web architectures and Linux-based
-            system administration
-          </p>
-
-          <div class="stats-container">
-            <div class="stat-item"><strong class="stat-value">4.00</strong> <span class="stat-label">GPA</span>
+        <section class="side-box">
+          <h2 class="side-box-header side-box-header-navy">Quick Stats</h2>
+          <div class="side-box-body">
+            <table class="mini-stats-table">
+              <tbody>
+                <tr>
+                  <th>Current GPA</th>
+                  <td class="stat-num">4.00</td>
+                </tr>
+                <tr>
+                  <th>Projects</th>
+                  <td class="stat-num">5+</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="side-actions">
+              <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">Email Me</a>
+              <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="retro-btn">Download CV</a>
             </div>
-            <div class="stat-item"><strong class="stat-value">5+</strong> <span class="stat-label">Projects</span></div>
           </div>
+        </section>
 
-          <div class="hero-links">
-            <a href="mailto:farrelendra15@gmail.com" class="link">Email me ↗</a>
-            <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="link">Download CV ↗</a>
+        <section class="side-box">
+          <h2 class="side-box-header side-box-header-gold">Connect Online</h2>
+          <ul class="dir-list">
+            <li><a href="mailto:farrelendra15@gmail.com">&gt; farrelendra15@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer">&gt; LinkedIn Profile</a></li>
+            <li><a href="https://instagram.com/farreru.riyal/" target="_blank" rel="noopener noreferrer">&gt; Instagram (@farreru.riyal)</a></li>
+            <li><a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">&gt; GitHub (farreru55)</a></li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- Main Portal Content -->
+      <main class="portal-main">
+        <!-- Hero / About Box -->
+        <section id="about" class="portal-section hero-box">
+          <div class="section-bar">
+            <span>About the Developer</span>
+            <span class="bar-tag">PROFILE</span>
           </div>
-        </div>
-
-        <div class="hero-image">
-          <img src="assets/img/farreru-compress.png" alt="Farrel Endra A." class="profile-pic">
-        </div>
-      </section>
-
-      <section id="projects" class="section">
-        <h2>Projects</h2>
-        <div class="project-list">
-
-          <div class="project-item">
-            <div class="project-header">
-              <h3>KantinMika - Canteen Management App</h3>
+          <div class="hero-inner">
+            <div class="hero-photo-frame">
+              <img src="assets/img/farreru-compress.png" alt="Farrel Endra A." class="profile-pic" width="2330"
+                height="2320" fetchpriority="high" />
+              <div class="photo-caption">Farrel Endra A.</div>
             </div>
-            <p>An Android-based canteen food ordering management application with multi-user support and QR code
-              scanning.</p>
-            <span class="tech">Android Java, SQLite, MySQL, PHP REST API</span>
-          </div>
-
-          <div class="project-item">
-            <div class="project-header">
-              <h3>Mobile E-Commerce Apps</h3>
+            <div class="hero-text">
+              <h1>Hi, I'm Farrel Endra A.</h1>
+              <p class="hero-subtitle">Information Systems Student &amp; Developer</p>
+              <p class="hero-desc">
+                Information Systems student at Dinamika University with a focus on modern web architectures and
+                Linux-based system administration.
+              </p>
+              <div class="hero-cta-row">
+                <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">Send Email</a>
+                <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="retro-btn">Download CV (PDF)</a>
+                <a href="projects.html" class="retro-btn">Browse All Projects</a>
+              </div>
             </div>
-            <p>A mobile e-commerce app featuring user authentication, product browsing, and cart management.</p>
-            <span class="tech">Flutter, Laravel</span>
           </div>
+        </section>
 
-          <div class="project-item">
-            <div class="project-header">
-              <h3>Financial Flow Management App</h3>
+        <!-- Featured Projects -->
+        <section id="projects" class="portal-section">
+          <div class="section-bar">
+            <h2>Featured Projects</h2>
+            <a href="projects.html" class="bar-link">&gt; View all projects</a>
+          </div>
+          <div class="section-body">
+            <table class="portal-table projects-table">
+              <thead>
+                <tr>
+                  <th scope="col">Project</th>
+                  <th scope="col">Description</th>
+                  <th scope="col">Tech Stack</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="item-title-cell">
+                    <strong>KantinMika - Canteen Management App</strong>
+                  </td>
+                  <td>
+                    An Android-based canteen food ordering management application with multi-user support and QR code
+                    scanning.
+                  </td>
+                  <td class="tech-cell">Android Java, SQLite, MySQL, PHP REST API</td>
+                </tr>
+                <tr>
+                  <td class="item-title-cell">
+                    <strong>Mobile E-Commerce Apps</strong>
+                  </td>
+                  <td>
+                    A mobile e-commerce app featuring user authentication, product browsing, and cart management.
+                  </td>
+                  <td class="tech-cell">Flutter, Laravel</td>
+                </tr>
+                <tr>
+                  <td class="item-title-cell">
+                    <strong>Financial Flow Management App</strong>
+                  </td>
+                  <td>
+                    A cross-platform mobile application to manage the financial flow of my organization.
+                  </td>
+                  <td class="tech-cell">Flutter, Firebase</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="section-footer-link">
+              <a href="projects.html">View All Projects &amp; Case Studies &gt;&gt;</a>
             </div>
-            <p>A cross-platform mobile application to manage the financial flow of my organization.</p>
-            <span class="tech">Flutter, Firebase</span>
           </div>
+        </section>
 
-        </div>
-        <div class="view-all-projects-container">
-          <a href="projects.html" class="view-all-projects-link">View All Projects & Case
-            Studies &rarr;</a>
-        </div>
-      </section>
+        <!-- Experience -->
+        <section id="experience" class="portal-section">
+          <div class="section-bar">
+            <h2>Experience</h2>
+          </div>
+          <div class="section-body">
+            <div class="record-list">
+              <article class="record-item">
+                <div class="record-head">
+                  <h3>SQL Laboratory Teaching Assistant</h3>
+                  <span class="record-date">[Aug 2026 - Present]</span>
+                </div>
+                <p class="record-org">Dinamika University</p>
+                <p class="record-desc">
+                  Teach students hands-on MySQL query writing, covering joins, subqueries, stored procedures, and other
+                  SQL topics.
+                </p>
+              </article>
 
-      <section id="experience" class="section">
-        <h2>Experience</h2>
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>SQL Laboratory Teaching Assistant</h3>
-              <span class="date">Aug 2026 - Present</span>
+              <article class="record-item">
+                <div class="record-head">
+                  <h3>Computer &amp; Laptop Technician (Internship)</h3>
+                  <span class="record-date">[Jul 2023 - Dec 2023]</span>
+                </div>
+                <p class="record-org">MEDIATAMA KOMPUTER</p>
+                <p class="record-desc">
+                  Gained experience in troubleshooting hardware/software issues, managing local network systems, and
+                  providing technical assistance.
+                </p>
+              </article>
             </div>
-            <p class="company">Dinamika University</p>
-            <p class="experience-desc">Teach students hands-on MySQL query writing, covering joins, subqueries, stored
-              procedures, and other SQL topics.</p>
           </div>
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Computer & Laptop Technician (Internship)</h3>
-              <span class="date">Jul 2023 - Dec 2023</span>
-            </div>
-            <p class="company">MEDIATAMA KOMPUTER</p>
-            <p class="experience-desc">Gained experience in troubleshooting hardware/software issues, managing
-              local network systems, and providing technical assistance.</p>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="education" class="section">
-        <h2>Education</h2>
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Bachelor of Information Systems</h3>
-              <span class="date">2024 - Present</span>
-            </div>
-            <p class="company">Dinamika University</p>
-            <ul class="experience-desc">
-              <li>Maintaining 4.00 GPA while active in technical projects and leadership roles.</li>
-              <li>Relevant coursework: Software Engineering, Database Systems, Network Security.</li>
-            </ul>
+        <!-- Education -->
+        <section id="education" class="portal-section">
+          <div class="section-bar">
+            <h2>Education</h2>
           </div>
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Computer & Network Engineering</h3>
-              <span class="date">2021 - 2024</span>
-            </div>
-            <p class="company">Tamansiswa Mojokerto Vocational High School</p>
-            <ul class="experience-desc">
-              <li>Ranked top 15 of 55+ participants in the provincial IT Network System Administration competition</li>
-              <li>Gained foundational IT skills through hands-on practice and industry internship.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
+          <div class="section-body">
+            <div class="record-list">
+              <article class="record-item">
+                <div class="record-head">
+                  <h3>Bachelor of Information Systems</h3>
+                  <span class="record-date">[2024 - Present]</span>
+                </div>
+                <p class="record-org">Dinamika University</p>
+                <ul class="record-bullets">
+                  <li>Maintaining 4.00 GPA while active in technical projects and leadership roles.</li>
+                  <li>Relevant coursework: Software Engineering, Database Systems, Network Security.</li>
+                </ul>
+              </article>
 
-      <section id="achievements" class="section">
-        <h2>Achievements</h2>
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Bronze Medal — International Paper Competition of Intergalactic 2026</h3>
-              <span class="date">2026</span>
+              <article class="record-item">
+                <div class="record-head">
+                  <h3>Computer &amp; Network Engineering</h3>
+                  <span class="record-date">[2021 - 2024]</span>
+                </div>
+                <p class="record-org">Tamansiswa Mojokerto Vocational High School</p>
+                <ul class="record-bullets">
+                  <li>Ranked top 15 of 55+ participants in the provincial IT Network System Administration competition.</li>
+                  <li>Gained foundational IT skills through hands-on practice and industry internship.</li>
+                </ul>
+              </article>
             </div>
-            <p class="company">University Student Category · Student Executive Board, Faculty of Mathematics and
-              Natural Sciences, Surabaya State University (UNESA)</p>
-            <p class="experience-desc">Awarded for the paper “Ignite the Future Through Youth Innovation and Sustainable
-              Global Collaboration.”</p>
           </div>
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Bronze Medal — International Essay Competition, FSB CUP 2026</h3>
-              <span class="date">2026</span>
+        </section>
+
+        <!-- Achievements -->
+        <section id="achievements" class="portal-section">
+          <div class="section-bar">
+            <h2>Achievements</h2>
+          </div>
+          <div class="section-body">
+            <div class="record-list">
+              <article class="record-item">
+                <div class="record-head">
+                  <h3>Bronze Medal - International Paper Competition of Intergalactic 2026</h3>
+                  <span class="record-date">[2026]</span>
+                </div>
+                <p class="record-org">
+                  University Student Category | Student Executive Board, Faculty of Mathematics and Natural Sciences,
+                  Surabaya State University (UNESA)
+                </p>
+                <p class="record-desc">
+                  Awarded for the paper "Ignite the Future Through Youth Innovation and Sustainable Global
+                  Collaboration."
+                </p>
+              </article>
+
+              <article class="record-item">
+                <div class="record-head">
+                  <h3>Bronze Medal - International Essay Competition, FSB CUP 2026</h3>
+                  <span class="record-date">[2026]</span>
+                </div>
+                <p class="record-org">Student Senate, Faculty of Letters and Culture, Gorontalo State University</p>
+                <p class="record-desc">
+                  Recognized for outstanding achievement in the FSB CUP 2026 international essay competition.
+                </p>
+              </article>
             </div>
-            <p class="company">Student Senate, Faculty of Letters and Culture, Gorontalo State University</p>
-            <p class="experience-desc">Recognized for outstanding achievement in the FSB CUP 2026 international essay
-              competition.</p>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="skills" class="section">
-        <h2>Skills</h2>
-        <div class="skills-content">
-          <div class="skill-category">
-            <strong>Frontend:</strong> HTML5, CSS3, JavaScript, jQuery, Bootstrap, TailwindCSS
+        <!-- Skills -->
+        <section id="skills" class="portal-section">
+          <div class="section-bar">
+            <h2>Technical Skills</h2>
           </div>
-          <div class="skill-category">
-            <strong>Backend:</strong> Laravel, PHP
+          <div class="section-body">
+            <table class="portal-table skills-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Frontend</th>
+                  <td>HTML5, CSS3, JavaScript, jQuery, Bootstrap, TailwindCSS</td>
+                </tr>
+                <tr>
+                  <th scope="row">Backend</th>
+                  <td>Laravel, PHP</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mobile</th>
+                  <td>Flutter, Android Java</td>
+                </tr>
+                <tr>
+                  <th scope="row">Database</th>
+                  <td>MySQL, PostgreSQL, SQLite, Firebase</td>
+                </tr>
+                <tr>
+                  <th scope="row">Programming &amp; Scripting</th>
+                  <td>Python, Bash, Java, Rust</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tools</th>
+                  <td>Git &amp; GitHub, VS Code, Figma, Android Studio, Microsoft Office</td>
+                </tr>
+                <tr>
+                  <th scope="row">Server &amp; DevOps</th>
+                  <td>Linux, Docker (containerization &amp; deployment), Advanced server configuration</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-          <div class="skill-category">
-            <strong>Mobile:</strong> Flutter, Android Java
-          </div>
-          <div class="skill-category">
-            <strong>Database:</strong> MySQL, PostgreSQL, SQLite, Firebase
-          </div>
-          <div class="skill-category">
-            <strong>Programming & Scripting:</strong> Python, Bash, Java, Rust
-          </div>
-          <div class="skill-category">
-            <strong>Tools:</strong> Git & GitHub, VS Code, Figma, Android Studio, Microsoft Office
-          </div>
-          <div class="skill-category">
-            <strong>Server & Devops:</strong> Linux, Docker (containerization & deployment), Advanced server
-            configuration
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p class="contact-desc">
-          I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions. Let's
-          build something great together.
-        </p>
-        <div class="contact-links">
-          <a href="mailto:farrelendra15@gmail.com" class="contact-link">Email ↗</a>
-          <a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer"
-            class="contact-link">LinkedIn ↗</a>
-          <a href="https://instagram.com/farreru.riyal/" class="contact-link">Instagram ↗</a>
-          <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub
-            ↗</a>
-        </div>
-      </section>
-    </main>
+        <!-- Contact -->
+        <section id="contact" class="portal-section contact-callout">
+          <div class="section-bar section-bar-gold">
+            <h2>Contact</h2>
+          </div>
+          <div class="section-body">
+            <p class="contact-desc">
+              I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+              Let's build something great together.
+            </p>
+            <div class="contact-links-bar">
+              <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">Email</a>
+              <a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer"
+                class="retro-btn">LinkedIn</a>
+              <a href="https://instagram.com/farreru.riyal/" target="_blank" rel="noopener noreferrer"
+                class="retro-btn">Instagram</a>
+              <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer"
+                class="retro-btn">GitHub</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
 
-    <footer class="footer">
-      <div class="footer-content">
-        <span>© Farrel Endra A.</span>
-        <div class="footer-links">
-          <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
+    <!-- Classic Portal Footer -->
+    <footer class="portal-footer">
+      <div class="footer-links-row">
+        <a href="#about">About</a> |
+        <a href="#projects">Projects</a> |
+        <a href="projects.html">All Projects</a> |
+        <a href="#experience">Experience</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#contact">Contact</a> |
+        <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="footer-copy">
+        &copy; Farrel Endra A. | <a href="#about">Back to top</a>
       </div>
     </footer>
   </div>
@@ -238,29 +371,34 @@
       const navMenu = document.getElementById('navMenu');
       const navLinks = navMenu.querySelectorAll('a');
 
-      // Toggle menu on click
+      function setMenuOpen(isOpen) {
+        menuToggle.classList.toggle('active', isOpen);
+        navMenu.classList.toggle('active', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      }
+
       menuToggle.addEventListener('click', (e) => {
         e.stopPropagation();
-        menuToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        document.body.classList.toggle('menu-open');
+        const isOpen = !navMenu.classList.contains('active');
+        setMenuOpen(isOpen);
       });
 
-      // Close menu when clicking on a link
-      navLinks.forEach(link => {
+      navLinks.forEach((link) => {
         link.addEventListener('click', () => {
-          menuToggle.classList.remove('active');
-          navMenu.classList.remove('active');
-          document.body.classList.remove('menu-open');
+          setMenuOpen(false);
         });
       });
 
-      // Close menu when clicking outside
       document.addEventListener('click', (e) => {
         if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
-          menuToggle.classList.remove('active');
-          navMenu.classList.remove('active');
-          document.body.classList.remove('menu-open');
+          setMenuOpen(false);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+          setMenuOpen(false);
+          menuToggle.focus();
         }
       });
     });

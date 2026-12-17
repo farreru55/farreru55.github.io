@@ -4,272 +4,391 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Projects | Farrel Endra A.</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <title>Projects | Farrel Endra A. Developer Portal</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <div class="container">
-    <header class="header">
-      <a href="index.html" class="logo">farreru</a>
-      <nav class="nav">
+  <div class="portal-wrapper">
+    <!-- Classic 2000s Portal Masthead -->
+    <header class="portal-header">
+      <div class="masthead-top">
+        <a href="index.html" class="portal-logo">
+          <span class="logo-badge">farreru</span>
+          <span class="logo-sub">.github.io</span>
+        </a>
+        <div class="masthead-welcome">
+          <p class="welcome-title">Projects &amp; Case Studies Archive</p>
+          <p class="welcome-meta">Click any project screenshot to open the image viewer</p>
+        </div>
+        <a href="index.html" class="retro-btn header-back-btn">&lt;&lt; Back to Home</a>
+      </div>
+
+      <nav class="top-utility-bar" aria-label="Primary navigation">
         <a href="index.html">Home</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="index.html#about">About</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="projects.html" aria-current="page">All Projects</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="index.html#experience">Experience</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="index.html#skills">Skills</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </header>
 
     <main class="projects-main">
-      <h1 class="projects-title">Projects</h1>
-
-      <div class="project-grid">
-
-        <!-- TUDULIST -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-10/ss-tudu-1.jpeg" class="project-card-img" alt="TUDULIST"
-            data-images="assets/img/projects/projects-10/ss-tudu-1.jpeg,assets/img/projects/projects-10/ss-tudu-2.jpeg,assets/img/projects/projects-10/ss-tudu-3.png,assets/img/projects/projects-10/ss-tudu-4.jpeg,assets/img/projects/projects-10/ss-tudu-5.png">
-          <div class="project-card-content">
-            <h3 class="project-card-title">TUDULIST</h3>
-            <p class="project-card-desc">A local Android-based To-Do List application
-              with dashboard and calendar view for task management.</p>
-            <span class="project-card-tech">Android Java, SQLite</span>
-          </div>
+      <div class="portal-section">
+        <div class="section-bar">
+          <h1>All Projects Directory</h1>
+          <span class="bar-tag">10 ENTRIES</span>
         </div>
 
-        <!-- KantinMika -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-9/ss-kantinmika-1.jpeg" class="project-card-img" alt="KantinMika"
-            data-images="assets/img/projects/projects-9/ss-kantinmika-1.jpeg,assets/img/projects/projects-9/ss-kantinmika-2.jpeg,assets/img/projects/projects-9/ss-kantinmika-3.jpeg,assets/img/projects/projects-9/ss-kantinmika-4.jpeg,assets/img/projects/projects-9/ss-kantinmika-5.jpeg,assets/img/projects/projects-9/ss-kantinmika-6.jpeg,assets/img/projects/projects-9/ss-kantinmika-7.jpeg,assets/img/projects/projects-9/ss-kantinmika-8.jpeg,assets/img/projects/projects-9/ss-kantinmika-9.jpeg">
-          <div class="project-card-content">
-            <h3 class="project-card-title">KantinMika - Canteen Management App</h3>
-            <p class="project-card-desc">An Android-based canteen food ordering management application with multi-user
-              support (customer and tenant). Includes a QR code scanning feature.</p>
-            <span class="project-card-tech">Android Java, SQLite, MySQL, PHP REST API</span>
+        <div class="section-body">
+          <div class="project-grid">
+            <!-- TUDULIST -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>TUDULIST</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for TUDULIST"
+                data-title="TUDULIST"
+                data-images="assets/img/projects/projects-10/ss-tudu-1.jpeg,assets/img/projects/projects-10/ss-tudu-2.jpeg,assets/img/projects/projects-10/ss-tudu-3.png,assets/img/projects/projects-10/ss-tudu-4.jpeg,assets/img/projects/projects-10/ss-tudu-5.png">
+                <img src="assets/img/projects/projects-10/ss-tudu-1.jpeg" class="project-card-img" alt="TUDULIST screenshot"
+                  width="640" height="360" fetchpriority="high" />
+                <span class="thumb-caption">[View 5 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A local Android-based To-Do List application with dashboard and calendar view
+                  for task management.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Android Java, SQLite</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- KantinMika -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>KantinMika - Canteen Management App</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for KantinMika"
+                data-title="KantinMika - Canteen Management App"
+                data-images="assets/img/projects/projects-9/ss-kantinmika-1.jpeg,assets/img/projects/projects-9/ss-kantinmika-2.jpeg,assets/img/projects/projects-9/ss-kantinmika-3.jpeg,assets/img/projects/projects-9/ss-kantinmika-4.jpeg,assets/img/projects/projects-9/ss-kantinmika-5.jpeg,assets/img/projects/projects-9/ss-kantinmika-6.jpeg,assets/img/projects/projects-9/ss-kantinmika-7.jpeg,assets/img/projects/projects-9/ss-kantinmika-8.jpeg,assets/img/projects/projects-9/ss-kantinmika-9.jpeg">
+                <img src="assets/img/projects/projects-9/ss-kantinmika-1.jpeg" class="project-card-img"
+                  alt="KantinMika screenshot" width="640" height="360" />
+                <span class="thumb-caption">[View 9 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">An Android-based canteen food ordering management application with multi-user
+                  support (customer and tenant). Includes a QR code scanning feature.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Android Java, SQLite, MySQL, PHP REST API</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mobile E-Commerce Apps -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Mobile E-Commerce Apps</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for Mobile E-Commerce Apps"
+                data-title="Mobile E-Commerce Apps"
+                data-images="assets/img/projects/projects-1/ss-login.png,assets/img/projects/projects-1/ss-register.png,assets/img/projects/projects-1/ss-home.png,assets/img/projects/projects-1/ss-search.png,assets/img/projects/projects-1/ss-add.png,assets/img/projects/projects-1/ss-profile.png">
+                <img src="assets/img/projects/projects-1/ss-login.png" class="project-card-img"
+                  alt="Mobile E-Commerce Apps screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View 6 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A full-featured mobile e-commerce application featuring secure user
+                  authentication, product browsing with advanced search and filtering, dynamic cart management, and user
+                  profile settings.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Flutter, Laravel</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Financial Flow -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Financial Flow Management App</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for Financial Flow Management App"
+                data-title="Financial Flow Management App"
+                data-images="assets/img/projects/projects-7/ss-finance-1.png,assets/img/projects/projects-7/ss-finance-2.png,assets/img/projects/projects-7/ss-finance-3.png">
+                <img src="assets/img/projects/projects-7/ss-finance-1.png" class="project-card-img"
+                  alt="Financial Flow Management App screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View 3 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A cross-platform mobile application developed to manage the financial flow of
+                  my organization. Includes tracking income, expenses, and generating financial reports.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Flutter, Firebase</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Commute Tracker -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Commute Tracker</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for Commute Tracker"
+                data-title="Commute Tracker"
+                data-images="assets/img/projects/projects-8/ss-commute-tracker-1.jpeg,assets/img/projects/projects-8/ss-commute-tracker-2.jpeg,assets/img/projects/projects-8/ss-commute-tracker-3.jpeg,assets/img/projects/projects-8/ss-commute-tracker-4.jpeg">
+                <img src="assets/img/projects/projects-8/ss-commute-tracker-1.jpeg" class="project-card-img"
+                  alt="Commute Tracker screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View 4 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">An application to record, track, and analyze daily commutes. Designed
+                  specifically to streamline everyday round-trip travel routines.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Flutter, Firebase</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Hima Jukebox -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Hima Jukebox</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for Hima Jukebox"
+                data-title="Hima Jukebox"
+                data-images="assets/img/projects/projects-6/ss-jukebox-3.png,assets/img/projects/projects-6/ss-jukebox-1.png,assets/img/projects/projects-6/ss-jukebox-2.png">
+                <img src="assets/img/projects/projects-6/ss-jukebox-3.png" class="project-card-img"
+                  alt="Hima Jukebox screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View 3 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A website designed for offering request music on the Secretariat, bringing
+                  members together through shared playlists.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> HTML5, TailwindCSS, Node.js, Socket.io</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Campaign Website -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Campaign Website</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshot for Campaign Website"
+                data-title="Campaign Website"
+                data-images="assets/img/projects/projects-3/campagnewebsite-1.png">
+                <img src="assets/img/projects/projects-3/campagnewebsite-1.png" class="project-card-img"
+                  alt="Campaign Website screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View Screenshot]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A responsive campaign website designed to effectively communicate a specific
+                  message and engage visitors focusing on accessibility and performance.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> HTML5, CSS3, JavaScript</span>
+                  <a href="https://farreru55.github.io/no-3/" target="_blank" rel="noopener noreferrer"
+                    class="retro-btn retro-btn-primary project-card-demo">Live Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Personal Dashboard -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Personal Dashboard</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshot for Personal Dashboard"
+                data-title="Personal Dashboard"
+                data-images="assets/img/projects/projects-4/mydashboard.png">
+                <img src="assets/img/projects/projects-4/mydashboard.png" class="project-card-img"
+                  alt="Personal Dashboard screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View Screenshot]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A personalized dashboard application designed to streamline daily tasks and
+                  information monitoring. Features data visualization widgets.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> HTML5, TailwindCSS, JavaScript</span>
+                  <a href="https://farreru55.github.io/mydashboard/" target="_blank" rel="noopener noreferrer"
+                    class="retro-btn retro-btn-primary project-card-demo">Live Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Figma Olicon -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Figma Design for Olicon</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshots for Figma Design for Olicon"
+                data-title="Figma Design for Olicon"
+                data-images="assets/img/projects/projects-5/ss-figma-1.png,assets/img/projects/projects-5/ss-figma-2.png,assets/img/projects/projects-5/ss-figma-3.png,assets/img/projects/projects-5/ss-figma-4.png">
+                <img src="assets/img/projects/projects-5/ss-figma-1.png" class="project-card-img"
+                  alt="Figma Design for Olicon screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View 4 Screenshots]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A complete UI/UX design and prototype for the Olicon (Indonesian National
+                  Olympics) platform, created entirely in Figma focusing on user flow.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Figma</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Portfolio NextJS -->
+            <article class="project-card">
+              <div class="project-card-bar">
+                <h2>Portfolio using NextJS</h2>
+              </div>
+              <button type="button" class="project-thumb-btn"
+                aria-label="Open screenshot for Portfolio using NextJS"
+                data-title="Portfolio using NextJS"
+                data-images="assets/img/projects/projects-2/ss-porto.png">
+                <img src="assets/img/projects/projects-2/ss-porto.png" class="project-card-img"
+                  alt="Portfolio using NextJS screenshot" width="640" height="360" loading="lazy" />
+                <span class="thumb-caption">[View Screenshot]</span>
+              </button>
+              <div class="project-card-content">
+                <p class="project-card-desc">A modern, high-performance personal portfolio website built focusing on SEO,
+                  server-side rendering, and smooth page transitions.</p>
+                <div class="project-card-meta">
+                  <span class="project-card-tech"><strong>Tech:</strong> Next.js, TypeScript</span>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
-
-        <!-- Mobile E-Commerce Apps -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-1/ss-login.png" class="project-card-img" alt="Mobile E-Commerce Apps"
-            data-images="assets/img/projects/projects-1/ss-login.png,assets/img/projects/projects-1/ss-register.png,assets/img/projects/projects-1/ss-home.png,assets/img/projects/projects-1/ss-search.png,assets/img/projects/projects-1/ss-add.png,assets/img/projects/projects-1/ss-profile.png">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Mobile E-Commerce Apps</h3>
-            <p class="project-card-desc">A full-featured mobile e-commerce application featuring secure user
-              authentication, product browsing with advanced search and filtering, dynamic cart management, and user
-              profile settings.</p>
-            <span class="project-card-tech">Flutter, Laravel</span>
-          </div>
-        </div>
-
-        <!-- Financial Flow -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-7/ss-finance-1.png" class="project-card-img"
-            alt="Financial Flow Management App"
-            data-images="assets/img/projects/projects-7/ss-finance-1.png,assets/img/projects/projects-7/ss-finance-2.png,assets/img/projects/projects-7/ss-finance-3.png">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Financial Flow Management App</h3>
-            <p class="project-card-desc">A cross-platform mobile application developed to manage the financial flow of
-              my organization. Includes tracking income, expenses, and generating financial reports.</p>
-            <span class="project-card-tech">Flutter, Firebase</span>
-          </div>
-        </div>
-
-        <!-- Commute Tracker -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-8/ss-commute-tracker-1.jpeg" class="project-card-img"
-            alt="Commute Tracker"
-            data-images="assets/img/projects/projects-8/ss-commute-tracker-1.jpeg,assets/img/projects/projects-8/ss-commute-tracker-2.jpeg,assets/img/projects/projects-8/ss-commute-tracker-3.jpeg,assets/img/projects/projects-8/ss-commute-tracker-4.jpeg">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Commute Tracker</h3>
-            <p class="project-card-desc">An application to record, track, and analyze daily commutes. Designed
-              specifically to streamline everyday round-trip travel routines.</p>
-            <span class="project-card-tech">Flutter, Firebase</span>
-          </div>
-        </div>
-
-        <!-- Hima Jukebox -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-6/ss-jukebox-3.png" class="project-card-img" alt="Hima Jukebox"
-            data-images="assets/img/projects/projects-6/ss-jukebox-3.png,assets/img/projects/projects-6/ss-jukebox-1.png,assets/img/projects/projects-6/ss-jukebox-2.png">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Hima Jukebox</h3>
-            <p class="project-card-desc">A Website designed for offering request music on the Secretariat, bringing
-              members together through shared playlists.</p>
-            <span class="project-card-tech">HTML5, TailwindCSS, Node.js, Socket.io</span>
-          </div>
-        </div>
-
-
-        <!-- Campaign Website -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-3/campagnewebsite-1.png" class="project-card-img"
-            alt="Campaign Website" data-images="assets/img/projects/projects-3/campagnewebsite-1.png">
-          <div class="project-card-content">
-            <div class="project-card-header-flex">
-              <h3 class="project-card-title">Campaign Website</h3>
-              <a href="https://farreru55.github.io/no-3/" target="_blank" rel="noopener noreferrer"
-                class="project-card-demo">Demo ↗</a>
-            </div>
-            <p class="project-card-desc">A responsive campaign website designed to effectively communicate a specific
-              message and engage visitors focusing on accessibility and performance.</p>
-            <span class="project-card-tech">HTML5, CSS3, JavaScript</span>
-          </div>
-        </div>
-
-        <!-- Personal Dashboard -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-4/mydashboard.png" class="project-card-img" alt="Personal Dashboard"
-            data-images="assets/img/projects/projects-4/mydashboard.png">
-          <div class="project-card-content">
-            <div class="project-card-header-flex">
-              <h3 class="project-card-title">Personal Dashboard</h3>
-              <a href="https://farreru55.github.io/mydashboard/" target="_blank" rel="noopener noreferrer"
-                class="project-card-demo">Demo ↗</a>
-            </div>
-            <p class="project-card-desc">A personalized dashboard application designed to streamline daily tasks and
-              information monitoring. Features data visualization widgets.</p>
-            <span class="project-card-tech">HTML5, TailwindCSS, JavaScript</span>
-          </div>
-        </div>
-
-        <!-- Figma Olicon -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-5/ss-figma-1.png" class="project-card-img"
-            alt="Figma Design for Olicon"
-            data-images="assets/img/projects/projects-5/ss-figma-1.png,assets/img/projects/projects-5/ss-figma-2.png,assets/img/projects/projects-5/ss-figma-3.png,assets/img/projects/projects-5/ss-figma-4.png">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Figma Design for Olicon</h3>
-            <p class="project-card-desc">A complete UI/UX design and prototype for the Olicon (Indonesian National
-              Olympics) platform, created entirely in Figma focusing on user flow.</p>
-            <span class="project-card-tech">Figma</span>
-          </div>
-        </div>
-
-        <!-- Portfolio NextJS -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-2/ss-porto.png" class="project-card-img" alt="Portfolio using NextJS"
-            data-images="assets/img/projects/projects-2/ss-porto.png">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Portfolio using NextJS</h3>
-            <p class="project-card-desc">A modern, high-performance personal portfolio website built focusing on SEO,
-              server-side rendering, and smooth page transitions.</p>
-            <span class="project-card-tech">Next.js, TypeScript</span>
-          </div>
-        </div>
-
       </div>
-
     </main>
 
-    <footer class="footer">
-      <div class="footer-content">
-        <span>© Farrel Endra A.</span>
-        <div class="footer-links">
-          <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
+    <footer class="portal-footer">
+      <div class="footer-links-row">
+        <a href="index.html">Home</a> |
+        <a href="index.html#about">About</a> |
+        <a href="index.html#projects">Featured Projects</a> |
+        <a href="index.html#contact">Contact</a> |
+        <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="footer-copy">
+        &copy; Farrel Endra A. | <a href="#">Back to top</a>
       </div>
     </footer>
   </div>
 
-  <!-- Carousel Modal -->
-  <div id="carouselModal" class="carousel-modal">
-    <span class="carousel-close" id="carouselClose">
-      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </span>
-    <button class="carousel-prev" id="carouselPrev">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"></polyline>
-      </svg>
-    </button>
-    <img class="carousel-content" id="carouselImg">
-    <button class="carousel-next" id="carouselNext">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="9 18 15 12 9 6"></polyline>
-      </svg>
-    </button>
-    <div class="carousel-counter" id="carouselCounter">1 / 1</div>
+  <!-- Classic 2000s Image Viewer Modal -->
+  <div id="carouselModal" class="carousel-modal" role="dialog" aria-modal="true" aria-labelledby="carouselTitle" hidden>
+    <div class="carousel-window">
+      <div class="carousel-window-bar">
+        <span id="carouselTitle">Project Screenshot</span>
+        <button type="button" class="carousel-close" id="carouselClose" aria-label="Close screenshot viewer">X</button>
+      </div>
+      <div class="carousel-stage">
+        <img class="carousel-content" id="carouselImg" alt="Project screenshot preview" />
+      </div>
+      <div class="carousel-controls-bar">
+        <button type="button" class="retro-btn carousel-prev" id="carouselPrev">&lt; Prev</button>
+        <span class="carousel-counter" id="carouselCounter">1 / 1</span>
+        <button type="button" class="retro-btn carousel-next" id="carouselNext">Next &gt;</button>
+      </div>
+    </div>
   </div>
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const modal = document.getElementById('carouselModal');
       const modalImg = document.getElementById('carouselImg');
+      const modalTitle = document.getElementById('carouselTitle');
       const closeBtn = document.getElementById('carouselClose');
       const prevBtn = document.getElementById('carouselPrev');
       const nextBtn = document.getElementById('carouselNext');
       const counter = document.getElementById('carouselCounter');
-      const thumbnails = document.querySelectorAll('.project-card-img');
+      const triggers = document.querySelectorAll('.project-thumb-btn');
 
       let currentImages = [];
       let currentIndex = 0;
+      let lastTrigger = null;
 
       function updateModal() {
         modalImg.src = currentImages[currentIndex];
+        modalImg.alt = `${modalTitle.textContent} screenshot ${currentIndex + 1} of ${currentImages.length}`;
         counter.textContent = `${currentIndex + 1} / ${currentImages.length}`;
 
-        // Hide arrows if only 1 image
-        if (currentImages.length <= 1) {
-          prevBtn.style.display = 'none';
-          nextBtn.style.display = 'none';
-        } else {
-          prevBtn.style.display = 'block';
-          nextBtn.style.display = 'block';
+        const hasMultiple = currentImages.length > 1;
+        prevBtn.hidden = !hasMultiple;
+        nextBtn.hidden = !hasMultiple;
+      }
+
+      function openModal(trigger) {
+        const imagesAttr = trigger.getAttribute('data-images');
+        if (!imagesAttr) return;
+        lastTrigger = trigger;
+        currentImages = imagesAttr.split(',');
+        currentIndex = 0;
+        modalTitle.textContent = trigger.getAttribute('data-title') || 'Project Screenshot';
+        updateModal();
+        modal.hidden = false;
+        modal.classList.add('show');
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove('show');
+        modal.hidden = true;
+        if (lastTrigger) {
+          lastTrigger.focus();
+          lastTrigger = null;
         }
       }
 
-      thumbnails.forEach(img => {
-        img.addEventListener('click', function () {
-          const imagesAttr = this.getAttribute('data-images');
-          if (imagesAttr) {
-            currentImages = imagesAttr.split(',');
-            currentIndex = 0;
-            updateModal();
-            modal.classList.add('show');
-          }
-        });
+      triggers.forEach((btn) => {
+        btn.addEventListener('click', () => openModal(btn));
       });
 
-      closeBtn.addEventListener('click', () => {
-        modal.classList.remove('show');
-      });
+      closeBtn.addEventListener('click', closeModal);
 
       modal.addEventListener('click', (e) => {
         if (e.target === modal) {
-          modal.classList.remove('show');
+          closeModal();
         }
       });
 
       prevBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
+        currentIndex = currentIndex > 0 ? currentIndex - 1 : currentImages.length - 1;
         updateModal();
       });
 
       nextBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
+        currentIndex = currentIndex < currentImages.length - 1 ? currentIndex + 1 : 0;
         updateModal();
       });
 
-      // Keyboard navigation
       document.addEventListener('keydown', (e) => {
-        if (!modal.classList.contains('show')) return;
-        if (e.key === 'Escape') modal.classList.remove('show');
-        if (e.key === 'ArrowLeft' && currentImages.length > 1) {
-          currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
+        if (modal.hidden) return;
+        if (e.key === 'Escape') {
+          closeModal();
+        } else if (e.key === 'ArrowLeft' && currentImages.length > 1) {
+          currentIndex = currentIndex > 0 ? currentIndex - 1 : currentImages.length - 1;
           updateModal();
-        }
-        if (e.key === 'ArrowRight' && currentImages.length > 1) {
-          currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
+        } else if (e.key === 'ArrowRight' && currentImages.length > 1) {
+          currentIndex = currentIndex < currentImages.length - 1 ? currentIndex + 1 : 0;
           updateModal();
         }
       });
