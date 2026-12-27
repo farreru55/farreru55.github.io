@@ -13,12 +13,14 @@
 
   <!-- My CSS -->
   <link rel="stylesheet" href="style.css" />
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&text=%E3%80%81%E3%81%93%E3%81%99%E3%81%A1%E3%81%A7%E3%81%AB%E3%81%AF%E3%82%93%E3%82%A1%E3%82%A9%E3%82%AA%E3%82%AF%E3%83%83%E3%83%87%E3%83%88%E3%83%91%E3%83%95%E3%83%99%E3%83%9B%E3%83%9D%E3%83%AA%E3%83%AB%E3%83%AC%E3%83%AD%E3%83%BC%EF%BC%9A&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
 </head>
 
 <body>
   <div class="container">
     <header class="header">
-      <a href="#" class="logo">farreru</a>
+      <a href="#" class="logo">farreru</a><div class="orn" aria-hidden="true"><img src="assets/deco/wave.svg" alt=""><span>ファレル：ポートフォリオ</span><img src="assets/deco/chevron.svg" alt=""></div>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
         <span class="hamburger-bar"></span>
         <span class="hamburger-bar"></span>
@@ -36,33 +38,22 @@
 
     <main>
       <section id="about" class="hero section">
-        <div class="hero-content">
-          <div class="about-header">
-            <h1 class="about-name">Hi, I'm Farrel Endra A.</h1>
-            <p class="subtitle about-subtitle">Information Systems Student & Developer</p>
-          </div>
-
-          <p class="description">
-            Information Systems student at Dinamika University with a focus on modern web architectures and Linux-based
-            system administration
-          </p>
-
-          <div class="stats-container">
-            <div class="stat-item"><strong class="stat-value">4.00</strong> <span class="stat-label">GPA</span>
-            </div>
-            <div class="stat-item"><strong class="stat-value">5+</strong> <span class="stat-label">Projects</span></div>
-          </div>
-
-          <div class="hero-links">
-            <a href="mailto:farrelendra15@gmail.com" class="link">Email me ↗</a>
-            <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="link">Download CV ↗</a>
-          </div>
-        </div>
-
-        <div class="hero-image">
-          <img src="assets/img/farreru-compress.png" alt="Farrel Endra A." class="profile-pic">
-        </div>
-      </section>
+<div class="poster">
+<div class="bar"><b>FARREL:<br>ENDRA</b><img class="ic" src="assets/deco/rings.svg" alt=""><small>Information Systems<br>Dinamika University</small><img class="ic" src="assets/deco/globe.svg" alt=""><small>(please) ask me about<br>web, mobile, Linux</small><em>(ASRORY)</em><b>DEV</b></div><i class="dash"></i>
+<div class="stage">
+<div class="shard s1"></div><div class="shard s2"></div><div class="shard s3"></div><div class="shard s4"></div>
+<img class="layer" data-depth="8" src="assets/deco/marmer.webp" alt="">
+<div class="photo" data-depth="4"><img src="assets/img/farreru-duo.webp" alt="Farrel Endra Asrory"></div>
+<div class="dots"></div>
+<img class="layer" data-depth="16" src="assets/deco/teknik.svg" alt="">
+<img class="emblem" data-depth="28" src="assets/deco/emblem.svg" alt="">
+</div><i class="dash"></i>
+<div class="bar"><b>BUILD:<br>TO SHIP</b><img class="ic wide" src="assets/deco/sound.svg" alt=""><small>come with me<br>[01] web [02] mobile</small><em>FOREVER to learn</em><small class="kata">ファレル：デベロッパー</small><b>✱ 2026</b></div>
+</div>
+<div class="intro"><div><p class="jp">こんにちは、ファレルです</p><h1 class="about-name">Farrel Endra Asrory</h1><p class="subtitle">Information Systems Student &amp; Developer</p></div>
+<div><p class="description">Information Systems student at Dinamika University with a focus on modern web architectures and Linux-based system administration.</p><p class="facts"><b>4.00</b> GPA <b>10</b> Projects</p>
+<div class="hero-links"><a href="mailto:farrelendra15@gmail.com" class="link">Email me ↗</a><a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="link">Download CV ↗</a></div></div></div>
+</section>
 
       <section id="projects" class="section">
         <h2>Projects</h2>
@@ -95,8 +86,7 @@
 
         </div>
         <div class="view-all-projects-container">
-          <a href="projects.html" class="view-all-projects-link">View All Projects & Case
-            Studies &rarr;</a>
+          <a href="projects.html" class="view-all-projects-link">View All Projects &rarr;</a>
         </div>
       </section>
 
@@ -223,13 +213,9 @@
     </main>
 
     <footer class="footer">
-      <div class="footer-content">
-        <span>© Farrel Endra A.</span>
-        <div class="footer-links">
-          <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-      </div>
-    </footer>
+<div class="f-top"><b>LET’S<br>BUILD.</b><div class="f-art" aria-hidden="true"><img class="ring" src="assets/deco/badge.svg" alt=""><img class="arr" src="assets/deco/arrow.svg" alt=""></div></div>
+<div class="f-bot"><span>© Farrel Endra A.</span><span>ポートフォリオ</span><a href="#">Back to top ↑</a></div>
+</footer>
   </div>
 
   <script>
@@ -265,6 +251,7 @@
       });
     });
   </script>
+<script src="fx.js"></script>
 </body>
 
 </html>
