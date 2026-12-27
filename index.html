@@ -14,17 +14,50 @@
     <header class="portal-header">
       <div class="masthead-top">
         <a href="index.html" class="portal-logo">
+          <svg class="pixel-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges"
+            aria-hidden="true">
+            <rect x="1" y="2" width="14" height="10" fill="#003366" />
+            <rect x="2" y="3" width="12" height="8" fill="#66ccff" />
+            <rect x="3" y="4" width="4" height="2" fill="#ffffff" />
+            <rect x="6" y="12" width="4" height="2" fill="#333333" />
+            <rect x="4" y="14" width="8" height="1" fill="#333333" />
+          </svg>
           <span class="logo-badge">farreru</span>
           <span class="logo-sub">.github.io</span>
         </a>
+
         <div class="masthead-welcome">
           <p class="welcome-title">Welcome to Farrel Endra A.'s Web Portal!</p>
           <p class="welcome-meta">Information Systems Student &amp; Developer | Dinamika University</p>
         </div>
+
+        <form class="quick-jump-form" id="quickJumpForm">
+          <label for="quickJumpSelect" class="quick-jump-label">Shortcuts:</label>
+          <select id="quickJumpSelect" class="retro-select">
+            <option value="#about">About Farrel</option>
+            <option value="#projects">Featured Projects</option>
+            <option value="projects.html">Full Project Archive</option>
+            <option value="#experience">Experience</option>
+            <option value="#education">Education</option>
+            <option value="#achievements">Achievements</option>
+            <option value="#skills">Technical Skills</option>
+            <option value="#contact">Contact</option>
+          </select>
+          <button type="submit" class="retro-btn retro-btn-sm">Go!</button>
+        </form>
+
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
           aria-expanded="false" aria-controls="navMenu">
           Menu
         </button>
+      </div>
+
+      <!-- Classic 2000s Folder Tabs (Half.com / Yahoo style) -->
+      <div class="folder-tabs-row" aria-label="Portal tabs">
+        <a href="index.html" class="folder-tab folder-tab-active">Main Portal</a>
+        <a href="projects.html" class="folder-tab">Projects Archive (10)</a>
+        <a href="#skills" class="folder-tab">Tech Specs</a>
+        <a href="#contact" class="folder-tab">Contact</a>
       </div>
 
       <nav class="top-utility-bar nav-responsive" id="navMenu" aria-label="Primary navigation">
@@ -51,7 +84,15 @@
       <!-- Left Navigation & Quick Info Rail -->
       <aside class="portal-sidebar" aria-label="Site directory and quick links">
         <section class="side-box">
-          <h2 class="side-box-header side-box-header-gold">Site Directory</h2>
+          <h2 class="side-box-header side-box-header-gold">
+            <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+              aria-hidden="true">
+              <rect x="1" y="3" width="5" height="2" fill="#996600" />
+              <rect x="1" y="5" width="14" height="9" fill="#cc9900" />
+              <rect x="2" y="6" width="12" height="7" fill="#ffee77" />
+            </svg>
+            <span>Site Directory</span>
+          </h2>
           <ul class="dir-list">
             <li><a href="#about">&gt; About Farrel</a></li>
             <li><a href="#projects">&gt; Featured Projects</a></li>
@@ -65,7 +106,15 @@
         </section>
 
         <section class="side-box">
-          <h2 class="side-box-header side-box-header-navy">Quick Stats</h2>
+          <h2 class="side-box-header side-box-header-navy">
+            <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+              aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" fill="#ffffff" />
+              <rect x="4" y="4" width="3" height="8" fill="#ffcc33" />
+              <rect x="8" y="6" width="3" height="6" fill="#cc3300" />
+            </svg>
+            <span>Quick Stats</span>
+          </h2>
           <div class="side-box-body">
             <table class="mini-stats-table">
               <tbody>
@@ -80,19 +129,50 @@
               </tbody>
             </table>
             <div class="side-actions">
-              <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">Email Me</a>
-              <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="retro-btn">Download CV</a>
+              <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">
+                <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                  aria-hidden="true">
+                  <rect x="1" y="3" width="14" height="10" fill="#ffffff" />
+                  <rect x="2" y="4" width="12" height="1" fill="#333333" />
+                  <rect x="3" y="5" width="2" height="2" fill="#333333" />
+                  <rect x="11" y="5" width="2" height="2" fill="#333333" />
+                  <rect x="5" y="7" width="6" height="2" fill="#333333" />
+                </svg>
+                <span>Email Me</span>
+              </a>
+              <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="retro-btn">
+                <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                  aria-hidden="true">
+                  <rect x="2" y="1" width="11" height="14" fill="#003399" />
+                  <rect x="4" y="1" width="7" height="5" fill="#ffffff" />
+                  <rect x="8" y="2" width="2" height="3" fill="#003399" />
+                  <rect x="4" y="8" width="8" height="6" fill="#eeeeee" />
+                </svg>
+                <span>Download CV</span>
+              </a>
             </div>
           </div>
         </section>
 
         <section class="side-box">
-          <h2 class="side-box-header side-box-header-gold">Connect Online</h2>
+          <h2 class="side-box-header side-box-header-gold">
+            <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+              aria-hidden="true">
+              <rect x="3" y="2" width="10" height="12" fill="#0066cc" />
+              <rect x="2" y="4" width="12" height="8" fill="#0066cc" />
+              <rect x="4" y="4" width="4" height="3" fill="#66cc66" />
+              <rect x="9" y="8" width="4" height="4" fill="#66cc66" />
+            </svg>
+            <span>Connect Online</span>
+          </h2>
           <ul class="dir-list">
             <li><a href="mailto:farrelendra15@gmail.com">&gt; farrelendra15@gmail.com</a></li>
-            <li><a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer">&gt; LinkedIn Profile</a></li>
-            <li><a href="https://instagram.com/farreru.riyal/" target="_blank" rel="noopener noreferrer">&gt; Instagram (@farreru.riyal)</a></li>
-            <li><a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">&gt; GitHub (farreru55)</a></li>
+            <li><a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer">&gt;
+                LinkedIn Profile</a></li>
+            <li><a href="https://instagram.com/farreru.riyal/" target="_blank" rel="noopener noreferrer">&gt; Instagram
+                (@farreru.riyal)</a></li>
+            <li><a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">&gt; GitHub
+                (farreru55)</a></li>
           </ul>
         </section>
       </aside>
@@ -102,7 +182,14 @@
         <!-- Hero / About Box -->
         <section id="about" class="portal-section hero-box">
           <div class="section-bar">
-            <span>About the Developer</span>
+            <span class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="5" y="2" width="6" height="5" fill="#ffcc33" />
+                <rect x="3" y="8" width="10" height="6" fill="#ffffff" />
+              </svg>
+              <span>About the Developer</span>
+            </span>
             <span class="bar-tag">PROFILE</span>
           </div>
           <div class="hero-inner">
@@ -119,9 +206,33 @@
                 Linux-based system administration.
               </p>
               <div class="hero-cta-row">
-                <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">Send Email</a>
-                <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="retro-btn">Download CV (PDF)</a>
-                <a href="projects.html" class="retro-btn">Browse All Projects</a>
+                <a href="mailto:farrelendra15@gmail.com" class="retro-btn retro-btn-primary">
+                  <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="1" y="3" width="14" height="10" fill="#ffffff" />
+                    <rect x="2" y="4" width="12" height="1" fill="#333333" />
+                    <rect x="4" y="6" width="8" height="2" fill="#333333" />
+                  </svg>
+                  <span>Send Email</span>
+                </a>
+                <a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="retro-btn">
+                  <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="1" width="11" height="14" fill="#003399" />
+                    <rect x="4" y="1" width="7" height="5" fill="#ffffff" />
+                    <rect x="4" y="8" width="8" height="6" fill="#eeeeee" />
+                  </svg>
+                  <span>Download CV (PDF)</span>
+                </a>
+                <a href="projects.html" class="retro-btn">
+                  <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="1" y="3" width="5" height="2" fill="#996600" />
+                    <rect x="1" y="5" width="14" height="9" fill="#cc9900" />
+                    <rect x="2" y="6" width="12" height="7" fill="#ffee77" />
+                  </svg>
+                  <span>Browse All Projects</span>
+                </a>
               </div>
             </div>
           </div>
@@ -130,7 +241,15 @@
         <!-- Featured Projects -->
         <section id="projects" class="portal-section">
           <div class="section-bar">
-            <h2>Featured Projects</h2>
+            <h2 class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="1" y="3" width="5" height="2" fill="#ffcc33" />
+                <rect x="1" y="5" width="14" height="9" fill="#ffcc33" />
+                <rect x="2" y="6" width="12" height="7" fill="#fff8dc" />
+              </svg>
+              <span>Featured Projects</span>
+            </h2>
             <a href="projects.html" class="bar-link">&gt; View all projects</a>
           </div>
           <div class="section-body">
@@ -182,7 +301,15 @@
         <!-- Experience -->
         <section id="experience" class="portal-section">
           <div class="section-bar">
-            <h2>Experience</h2>
+            <h2 class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="5" y="2" width="6" height="2" fill="#ffcc33" />
+                <rect x="2" y="4" width="12" height="10" fill="#cc6600" />
+                <rect x="3" y="5" width="10" height="8" fill="#ffcc66" />
+              </svg>
+              <span>Experience</span>
+            </h2>
           </div>
           <div class="section-body">
             <div class="record-list">
@@ -216,7 +343,15 @@
         <!-- Education -->
         <section id="education" class="portal-section">
           <div class="section-bar">
-            <h2>Education</h2>
+            <h2 class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="2" y="3" width="5" height="10" fill="#ffffff" />
+                <rect x="9" y="3" width="5" height="10" fill="#ffffff" />
+                <rect x="7" y="4" width="2" height="9" fill="#ffcc33" />
+              </svg>
+              <span>Education</span>
+            </h2>
           </div>
           <div class="section-body">
             <div class="record-list">
@@ -250,7 +385,15 @@
         <!-- Achievements -->
         <section id="achievements" class="portal-section">
           <div class="section-bar">
-            <h2>Achievements</h2>
+            <h2 class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="4" y="2" width="8" height="6" fill="#ffcc33" />
+                <rect x="6" y="8" width="4" height="3" fill="#ffcc33" />
+                <rect x="4" y="11" width="8" height="3" fill="#cc9900" />
+              </svg>
+              <span>Achievements</span>
+            </h2>
           </div>
           <div class="section-body">
             <div class="record-list">
@@ -286,7 +429,15 @@
         <!-- Skills -->
         <section id="skills" class="portal-section">
           <div class="section-bar">
-            <h2>Technical Skills</h2>
+            <h2 class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="2" y="2" width="12" height="9" fill="#cccccc" />
+                <rect x="3" y="3" width="10" height="7" fill="#002244" />
+                <rect x="5" y="12" width="6" height="2" fill="#cccccc" />
+              </svg>
+              <span>Technical Skills</span>
+            </h2>
           </div>
           <div class="section-body">
             <table class="portal-table skills-table">
@@ -327,7 +478,16 @@
         <!-- Contact -->
         <section id="contact" class="portal-section contact-callout">
           <div class="section-bar section-bar-gold">
-            <h2>Contact</h2>
+            <h2 class="bar-title-with-icon">
+              <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                aria-hidden="true">
+                <rect x="1" y="3" width="14" height="10" fill="#ffffff" />
+                <rect x="1" y="3" width="14" height="1" fill="#111111" />
+                <rect x="2" y="4" width="12" height="1" fill="#cc3300" />
+                <rect x="4" y="6" width="8" height="2" fill="#111111" />
+              </svg>
+              <span>Contact</span>
+            </h2>
           </div>
           <div class="section-body">
             <p class="contact-desc">
@@ -370,6 +530,8 @@
       const menuToggle = document.getElementById('menuToggle');
       const navMenu = document.getElementById('navMenu');
       const navLinks = navMenu.querySelectorAll('a');
+      const quickJumpForm = document.getElementById('quickJumpForm');
+      const quickJumpSelect = document.getElementById('quickJumpSelect');
 
       function setMenuOpen(isOpen) {
         menuToggle.classList.toggle('active', isOpen);
@@ -399,6 +561,20 @@
         if (e.key === 'Escape' && navMenu.classList.contains('active')) {
           setMenuOpen(false);
           menuToggle.focus();
+        }
+      });
+
+      quickJumpForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const target = quickJumpSelect.value;
+        if (!target) return;
+        if (target.startsWith('#')) {
+          const el = document.querySelector(target);
+          if (el) {
+            el.scrollIntoView();
+          }
+        } else {
+          window.location.href = target;
         }
       });
     });

@@ -6,7 +6,7 @@
   --surface-alt: #f5f5ef;
   --surface-button: #e4e4dc;
   --navy: #003366;
-  --navy-dark: #002244;
+  --navy-mid: #0d4a8a;
   --gold: #ffcc33;
   --gold-soft: #fff8dc;
   --link-blue: #0000cc;
@@ -39,7 +39,22 @@ body {
   line-height: 1.55;
   color: var(--ink);
   background-color: var(--page-gutter);
+  background-image: repeating-linear-gradient(
+    0deg,
+    #d6d6ce 0,
+    #d6d6ce 2px,
+    #e2e2da 2px,
+    #e2e2da 4px
+  );
   padding: 12px;
+}
+
+/* Crisp 2000s pixel-art icons */
+.pixel-icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  image-rendering: pixelated;
 }
 
 /* Base interactive affordances (R-39, R-32) */
@@ -72,7 +87,9 @@ a:hover {
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
   outline: 2px solid var(--accent-red);
   outline-offset: 2px;
 }
@@ -82,7 +99,7 @@ button:focus-visible {
   max-width: 980px;
   margin: 0 auto;
   background-color: var(--surface-white);
-  border: 1px solid var(--navy);
+  border: 2px ridge var(--border-mid);
 }
 
 /* Masthead */
@@ -95,14 +112,16 @@ button:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 12px 14px;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px 14px;
   background-color: var(--surface-white);
 }
 
 .portal-logo {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
+  gap: 6px;
   text-decoration: none;
   border: 2px solid var(--navy);
   background-color: var(--gold);
@@ -116,7 +135,7 @@ button:focus-visible {
 
 .logo-badge {
   font-family: var(--font-heading);
-  font-size: 22px;
+  font-size: 21px;
   font-weight: 700;
   color: var(--navy);
   letter-spacing: -0.02em;
@@ -131,12 +150,12 @@ button:focus-visible {
 
 .masthead-welcome {
   flex: 1;
-  min-width: 0;
+  min-width: 200px;
 }
 
 .welcome-title {
   font-family: var(--font-heading);
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--navy);
 }
@@ -148,6 +167,75 @@ button:focus-visible {
 
 .header-back-btn {
   flex-shrink: 0;
+}
+
+/* Travelocity-style Quick Jump Bar */
+.quick-jump-form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--gold-soft);
+  border: 1px solid var(--border-mid);
+  padding: 4px 8px;
+}
+
+.quick-jump-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.retro-select,
+.retro-input {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--ink);
+  background-color: #ffffff;
+  border-top: 2px solid var(--border-dark);
+  border-left: 2px solid var(--border-dark);
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  padding: 3px 6px;
+  min-height: 28px;
+}
+
+/* Classic 2000s Folder Tabs */
+.folder-tabs-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0 14px;
+  background-color: var(--surface-white);
+}
+
+.folder-tab {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--navy);
+  background-color: var(--surface-button);
+  border-top: 1px solid var(--navy);
+  border-left: 1px solid var(--navy);
+  border-right: 1px solid var(--navy);
+  padding: 5px 12px;
+}
+
+.folder-tab:visited {
+  color: var(--navy);
+}
+
+.folder-tab:hover {
+  background-color: var(--gold-soft);
+  color: var(--accent-red);
+}
+
+.folder-tab-active,
+.folder-tab-active:visited,
+.folder-tab-active:hover {
+  background-color: var(--navy);
+  color: #ffffff;
 }
 
 /* Top navy utility bar */
@@ -223,11 +311,14 @@ button:focus-visible {
 }
 
 .side-box {
-  border: 1px solid var(--navy);
+  border: 2px groove var(--border-light);
   background-color: var(--gold-soft);
 }
 
 .side-box-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 700;
@@ -243,7 +334,7 @@ button:focus-visible {
 }
 
 .side-box-header-navy {
-  background-color: var(--navy);
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy-mid) 100%);
   color: #ffffff;
 }
 
@@ -304,6 +395,54 @@ button:focus-visible {
   gap: 6px;
 }
 
+/* Classic 88x31 Web Badges */
+.web-badges-box {
+  display: grid;
+  grid-template-columns: repeat(2, 88px);
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid var(--border-mid);
+  background-color: var(--surface-alt);
+}
+
+.badge-88x31 {
+  width: 88px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.15;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #333333;
+  border-bottom: 2px solid #333333;
+}
+
+.badge-navy {
+  background-color: var(--navy);
+  color: #ffffff;
+}
+
+.badge-gold {
+  background-color: var(--gold);
+  color: var(--ink);
+}
+
+.badge-dark {
+  background-color: #222222;
+  color: #66ff66;
+}
+
+.badge-red {
+  background-color: var(--accent-red);
+  color: #ffffff;
+}
+
 /* Main Content Column */
 .portal-main {
   display: flex;
@@ -313,7 +452,7 @@ button:focus-visible {
 }
 
 .portal-section {
-  border: 1px solid var(--navy);
+  border: 2px groove var(--border-light);
   background-color: var(--surface-white);
 }
 
@@ -323,7 +462,7 @@ button:focus-visible {
   justify-content: space-between;
   gap: 10px;
   padding: 5px 10px;
-  background-color: var(--navy);
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy-mid) 100%);
   color: #ffffff;
   font-family: var(--font-heading);
   font-size: 14px;
@@ -337,8 +476,14 @@ button:focus-visible {
   color: inherit;
 }
 
+.bar-title-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .section-bar-gold {
-  background-color: var(--gold);
+  background: var(--gold);
   color: var(--ink);
   border-bottom: 1px solid var(--navy);
 }
@@ -381,7 +526,7 @@ button:focus-visible {
 
 .hero-photo-frame {
   flex-shrink: 0;
-  border: 1px solid var(--border-dark);
+  border: 2px ridge var(--border-mid);
   background-color: var(--surface-white);
   padding: 4px;
   text-align: center;
@@ -440,6 +585,7 @@ button:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
@@ -452,6 +598,12 @@ button:focus-visible {
   border-bottom: 2px solid var(--border-dark);
   padding: 6px 12px;
   min-height: 32px;
+}
+
+.retro-btn-sm {
+  padding: 3px 10px;
+  min-height: 28px;
+  font-size: 11px;
 }
 
 .retro-btn:visited {
@@ -627,6 +779,39 @@ button:focus-visible {
   padding: 12px;
 }
 
+.archive-search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: var(--gold-soft);
+  border-bottom: 1px solid var(--border-mid);
+}
+
+.archive-search-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.archive-search-bar .retro-input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.empty-state-box {
+  padding: 14px;
+  border: 2px dashed var(--border-mid);
+  background-color: var(--surface-alt);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.empty-state-box[hidden] {
+  display: none;
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -636,8 +821,12 @@ button:focus-visible {
 .project-card {
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--navy);
+  border: 2px groove var(--border-light);
   background-color: var(--surface-white);
+}
+
+.project-card[hidden] {
+  display: none;
 }
 
 .project-card-bar {
@@ -677,7 +866,9 @@ button:focus-visible {
 }
 
 .thumb-caption {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   margin-top: 4px;
   font-size: 11px;
   font-weight: 700;
@@ -745,7 +936,7 @@ button:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: var(--navy);
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy-mid) 100%);
   color: #ffffff;
   padding: 4px 8px;
   font-family: var(--font-heading);
@@ -827,6 +1018,7 @@ button:focus-visible {
   body {
     padding: 0;
     background-color: var(--surface-white);
+    background-image: none;
   }
 
   .portal-wrapper {
@@ -837,6 +1029,20 @@ button:focus-visible {
 
   .masthead-top {
     flex-wrap: wrap;
+  }
+
+  .quick-jump-form {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .quick-jump-form .retro-select {
+    flex: 1;
+    min-height: 44px;
+  }
+
+  .folder-tabs-row {
+    display: none;
   }
 
   .menu-toggle {
@@ -863,7 +1069,8 @@ button:focus-visible {
 
   .top-utility-bar a,
   .retro-btn,
-  .dir-list a {
+  .dir-list a,
+  .retro-input {
     min-height: 44px;
     display: flex;
     align-items: center;

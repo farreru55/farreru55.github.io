@@ -14,6 +14,14 @@
     <header class="portal-header">
       <div class="masthead-top">
         <a href="index.html" class="portal-logo">
+          <svg class="pixel-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges"
+            aria-hidden="true">
+            <rect x="1" y="2" width="14" height="10" fill="#003366" />
+            <rect x="2" y="3" width="12" height="8" fill="#66ccff" />
+            <rect x="3" y="4" width="4" height="2" fill="#ffffff" />
+            <rect x="6" y="12" width="4" height="2" fill="#333333" />
+            <rect x="4" y="14" width="8" height="1" fill="#333333" />
+          </svg>
           <span class="logo-badge">farreru</span>
           <span class="logo-sub">.github.io</span>
         </a>
@@ -22,6 +30,14 @@
           <p class="welcome-meta">Click any project screenshot to open the image viewer</p>
         </div>
         <a href="index.html" class="retro-btn header-back-btn">&lt;&lt; Back to Home</a>
+      </div>
+
+      <!-- Classic 2000s Folder Tabs -->
+      <div class="folder-tabs-row" aria-label="Portal tabs">
+        <a href="index.html" class="folder-tab">Main Portal</a>
+        <a href="projects.html" class="folder-tab folder-tab-active">Projects Archive (10)</a>
+        <a href="index.html#skills" class="folder-tab">Tech Specs</a>
+        <a href="index.html#contact" class="folder-tab">Contact</a>
       </div>
 
       <nav class="top-utility-bar" aria-label="Primary navigation">
@@ -42,24 +58,53 @@
     <main class="projects-main">
       <div class="portal-section">
         <div class="section-bar">
-          <h1>All Projects Directory</h1>
-          <span class="bar-tag">10 ENTRIES</span>
+          <h1 class="bar-title-with-icon">
+            <svg class="pixel-icon" width="14" height="14" viewBox="0 0 16 16" shape-rendering="crispEdges"
+              aria-hidden="true">
+              <rect x="1" y="3" width="5" height="2" fill="#ffcc33" />
+              <rect x="1" y="5" width="14" height="9" fill="#ffcc33" />
+              <rect x="2" y="6" width="12" height="7" fill="#fff8dc" />
+            </svg>
+            <span>All Projects Directory</span>
+          </h1>
+          <span class="bar-tag" id="projectsCountBadge">10 ENTRIES</span>
         </div>
 
+        <!-- Classic 2000s Search Bar -->
+        <form class="archive-search-bar" id="projectSearchForm">
+          <label for="projectSearchInput" class="archive-search-label">Search Projects:</label>
+          <input type="text" id="projectSearchInput" class="retro-input"
+            placeholder="e.g. Flutter, Android, Laravel..." />
+          <button type="submit" class="retro-btn retro-btn-primary retro-btn-sm">Search</button>
+          <button type="button" id="projectSearchReset" class="retro-btn retro-btn-sm">Reset</button>
+        </form>
+
         <div class="section-body">
-          <div class="project-grid">
+          <div class="empty-state-box" id="projectsEmptyState" hidden>
+            <p><strong>No matching projects found.</strong></p>
+            <p>Try another keyword (such as Flutter, Java, or Figma) or click Reset to view all 10 projects.</p>
+          </div>
+
+          <div class="project-grid" id="projectGrid">
             <!-- TUDULIST -->
-            <article class="project-card">
+            <article class="project-card" data-search="tudulist android java sqlite to-do list task management">
               <div class="project-card-bar">
                 <h2>TUDULIST</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshots for TUDULIST"
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshots for TUDULIST"
                 data-title="TUDULIST"
                 data-images="assets/img/projects/projects-10/ss-tudu-1.jpeg,assets/img/projects/projects-10/ss-tudu-2.jpeg,assets/img/projects/projects-10/ss-tudu-3.png,assets/img/projects/projects-10/ss-tudu-4.jpeg,assets/img/projects/projects-10/ss-tudu-5.png">
-                <img src="assets/img/projects/projects-10/ss-tudu-1.jpeg" class="project-card-img" alt="TUDULIST screenshot"
-                  width="640" height="360" fetchpriority="high" />
-                <span class="thumb-caption">[View 5 Screenshots]</span>
+                <img src="assets/img/projects/projects-10/ss-tudu-1.jpeg" class="project-card-img"
+                  alt="TUDULIST screenshot" width="640" height="360" fetchpriority="high" />
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 5 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A local Android-based To-Do List application with dashboard and calendar view
@@ -71,17 +116,25 @@
             </article>
 
             <!-- KantinMika -->
-            <article class="project-card">
+            <article class="project-card"
+              data-search="kantinmika canteen management android java sqlite mysql php rest api qr">
               <div class="project-card-bar">
                 <h2>KantinMika - Canteen Management App</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshots for KantinMika"
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshots for KantinMika"
                 data-title="KantinMika - Canteen Management App"
                 data-images="assets/img/projects/projects-9/ss-kantinmika-1.jpeg,assets/img/projects/projects-9/ss-kantinmika-2.jpeg,assets/img/projects/projects-9/ss-kantinmika-3.jpeg,assets/img/projects/projects-9/ss-kantinmika-4.jpeg,assets/img/projects/projects-9/ss-kantinmika-5.jpeg,assets/img/projects/projects-9/ss-kantinmika-6.jpeg,assets/img/projects/projects-9/ss-kantinmika-7.jpeg,assets/img/projects/projects-9/ss-kantinmika-8.jpeg,assets/img/projects/projects-9/ss-kantinmika-9.jpeg">
                 <img src="assets/img/projects/projects-9/ss-kantinmika-1.jpeg" class="project-card-img"
                   alt="KantinMika screenshot" width="640" height="360" />
-                <span class="thumb-caption">[View 9 Screenshots]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 9 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">An Android-based canteen food ordering management application with multi-user
@@ -93,17 +146,24 @@
             </article>
 
             <!-- Mobile E-Commerce Apps -->
-            <article class="project-card">
+            <article class="project-card" data-search="mobile e-commerce apps flutter laravel cart authentication">
               <div class="project-card-bar">
                 <h2>Mobile E-Commerce Apps</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshots for Mobile E-Commerce Apps"
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshots for Mobile E-Commerce Apps"
                 data-title="Mobile E-Commerce Apps"
                 data-images="assets/img/projects/projects-1/ss-login.png,assets/img/projects/projects-1/ss-register.png,assets/img/projects/projects-1/ss-home.png,assets/img/projects/projects-1/ss-search.png,assets/img/projects/projects-1/ss-add.png,assets/img/projects/projects-1/ss-profile.png">
                 <img src="assets/img/projects/projects-1/ss-login.png" class="project-card-img"
                   alt="Mobile E-Commerce Apps screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View 6 Screenshots]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 6 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A full-featured mobile e-commerce application featuring secure user
@@ -116,7 +176,7 @@
             </article>
 
             <!-- Financial Flow -->
-            <article class="project-card">
+            <article class="project-card" data-search="financial flow management app flutter firebase income expenses">
               <div class="project-card-bar">
                 <h2>Financial Flow Management App</h2>
               </div>
@@ -126,7 +186,15 @@
                 data-images="assets/img/projects/projects-7/ss-finance-1.png,assets/img/projects/projects-7/ss-finance-2.png,assets/img/projects/projects-7/ss-finance-3.png">
                 <img src="assets/img/projects/projects-7/ss-finance-1.png" class="project-card-img"
                   alt="Financial Flow Management App screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View 3 Screenshots]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 3 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A cross-platform mobile application developed to manage the financial flow of
@@ -138,17 +206,24 @@
             </article>
 
             <!-- Commute Tracker -->
-            <article class="project-card">
+            <article class="project-card" data-search="commute tracker flutter firebase travel">
               <div class="project-card-bar">
                 <h2>Commute Tracker</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshots for Commute Tracker"
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshots for Commute Tracker"
                 data-title="Commute Tracker"
                 data-images="assets/img/projects/projects-8/ss-commute-tracker-1.jpeg,assets/img/projects/projects-8/ss-commute-tracker-2.jpeg,assets/img/projects/projects-8/ss-commute-tracker-3.jpeg,assets/img/projects/projects-8/ss-commute-tracker-4.jpeg">
                 <img src="assets/img/projects/projects-8/ss-commute-tracker-1.jpeg" class="project-card-img"
                   alt="Commute Tracker screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View 4 Screenshots]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 4 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">An application to record, track, and analyze daily commutes. Designed
@@ -160,17 +235,24 @@
             </article>
 
             <!-- Hima Jukebox -->
-            <article class="project-card">
+            <article class="project-card" data-search="hima jukebox html5 tailwindcss node.js socket.io music">
               <div class="project-card-bar">
                 <h2>Hima Jukebox</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshots for Hima Jukebox"
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshots for Hima Jukebox"
                 data-title="Hima Jukebox"
                 data-images="assets/img/projects/projects-6/ss-jukebox-3.png,assets/img/projects/projects-6/ss-jukebox-1.png,assets/img/projects/projects-6/ss-jukebox-2.png">
                 <img src="assets/img/projects/projects-6/ss-jukebox-3.png" class="project-card-img"
                   alt="Hima Jukebox screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View 3 Screenshots]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 3 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A website designed for offering request music on the Secretariat, bringing
@@ -182,17 +264,23 @@
             </article>
 
             <!-- Campaign Website -->
-            <article class="project-card">
+            <article class="project-card" data-search="campaign website html5 css3 javascript">
               <div class="project-card-bar">
                 <h2>Campaign Website</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshot for Campaign Website"
-                data-title="Campaign Website"
-                data-images="assets/img/projects/projects-3/campagnewebsite-1.png">
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshot for Campaign Website"
+                data-title="Campaign Website" data-images="assets/img/projects/projects-3/campagnewebsite-1.png">
                 <img src="assets/img/projects/projects-3/campagnewebsite-1.png" class="project-card-img"
                   alt="Campaign Website screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View Screenshot]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View Screenshot]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A responsive campaign website designed to effectively communicate a specific
@@ -206,17 +294,23 @@
             </article>
 
             <!-- Personal Dashboard -->
-            <article class="project-card">
+            <article class="project-card" data-search="personal dashboard html5 tailwindcss javascript">
               <div class="project-card-bar">
                 <h2>Personal Dashboard</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshot for Personal Dashboard"
-                data-title="Personal Dashboard"
-                data-images="assets/img/projects/projects-4/mydashboard.png">
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshot for Personal Dashboard"
+                data-title="Personal Dashboard" data-images="assets/img/projects/projects-4/mydashboard.png">
                 <img src="assets/img/projects/projects-4/mydashboard.png" class="project-card-img"
                   alt="Personal Dashboard screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View Screenshot]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View Screenshot]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A personalized dashboard application designed to streamline daily tasks and
@@ -230,17 +324,24 @@
             </article>
 
             <!-- Figma Olicon -->
-            <article class="project-card">
+            <article class="project-card" data-search="figma design olicon ui ux prototype">
               <div class="project-card-bar">
                 <h2>Figma Design for Olicon</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshots for Figma Design for Olicon"
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshots for Figma Design for Olicon"
                 data-title="Figma Design for Olicon"
                 data-images="assets/img/projects/projects-5/ss-figma-1.png,assets/img/projects/projects-5/ss-figma-2.png,assets/img/projects/projects-5/ss-figma-3.png,assets/img/projects/projects-5/ss-figma-4.png">
                 <img src="assets/img/projects/projects-5/ss-figma-1.png" class="project-card-img"
                   alt="Figma Design for Olicon screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View 4 Screenshots]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View 4 Screenshots]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A complete UI/UX design and prototype for the Olicon (Indonesian National
@@ -252,17 +353,23 @@
             </article>
 
             <!-- Portfolio NextJS -->
-            <article class="project-card">
+            <article class="project-card" data-search="portfolio nextjs next.js typescript seo">
               <div class="project-card-bar">
                 <h2>Portfolio using NextJS</h2>
               </div>
-              <button type="button" class="project-thumb-btn"
-                aria-label="Open screenshot for Portfolio using NextJS"
-                data-title="Portfolio using NextJS"
-                data-images="assets/img/projects/projects-2/ss-porto.png">
+              <button type="button" class="project-thumb-btn" aria-label="Open screenshot for Portfolio using NextJS"
+                data-title="Portfolio using NextJS" data-images="assets/img/projects/projects-2/ss-porto.png">
                 <img src="assets/img/projects/projects-2/ss-porto.png" class="project-card-img"
                   alt="Portfolio using NextJS screenshot" width="640" height="360" loading="lazy" />
-                <span class="thumb-caption">[View Screenshot]</span>
+                <span class="thumb-caption">
+                  <svg class="pixel-icon" width="12" height="12" viewBox="0 0 16 16" shape-rendering="crispEdges"
+                    aria-hidden="true">
+                    <rect x="2" y="4" width="12" height="9" fill="#333333" />
+                    <rect x="5" y="2" width="6" height="2" fill="#333333" />
+                    <rect x="6" y="6" width="4" height="4" fill="#66ccff" />
+                  </svg>
+                  <span>[View Screenshot]</span>
+                </span>
               </button>
               <div class="project-card-content">
                 <p class="project-card-desc">A modern, high-performance personal portfolio website built focusing on SEO,
@@ -320,9 +427,40 @@
       const counter = document.getElementById('carouselCounter');
       const triggers = document.querySelectorAll('.project-thumb-btn');
 
+      const searchForm = document.getElementById('projectSearchForm');
+      const searchInput = document.getElementById('projectSearchInput');
+      const searchReset = document.getElementById('projectSearchReset');
+      const projectCards = document.querySelectorAll('.project-card');
+      const emptyState = document.getElementById('projectsEmptyState');
+      const countBadge = document.getElementById('projectsCountBadge');
+
       let currentImages = [];
       let currentIndex = 0;
       let lastTrigger = null;
+
+      function filterProjects() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+        projectCards.forEach((card) => {
+          const haystack = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+          const match = !query || haystack.includes(query);
+          card.hidden = !match;
+          if (match) visibleCount += 1;
+        });
+        emptyState.hidden = visibleCount > 0;
+        countBadge.textContent = `${visibleCount} ${visibleCount === 1 ? 'ENTRY' : 'ENTRIES'}`;
+      }
+
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        filterProjects();
+      });
+
+      searchReset.addEventListener('click', () => {
+        searchInput.value = '';
+        filterProjects();
+        searchInput.focus();
+      });
 
       function updateModal() {
         modalImg.src = currentImages[currentIndex];
