@@ -1,315 +1,188 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Projects | Farrel Endra A.</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
-<link href="https://fonts.googleapis.com/css2?family=DotGothic16&text=%E3%82%A1%E3%82%A9%E3%82%AA%E3%82%AF%E3%83%88%E3%83%95%E3%83%9B%E3%83%9D%E3%83%AA%E3%83%AB%E3%83%AC%E3%83%BC%EF%BC%9A&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="theme.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Farrel Endra Asrory</title>
+  <meta name="description" content="Farrel Endra Asrory, Information Systems student at Dinamika University. Web and mobile projects, Linux, teaching and experience.">
+  <link rel="icon" type="image/svg+xml" href="assets/deco/orbit.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="fx.js" defer></script>
 </head>
-
-<body>
-  <div class="container">
-    <header class="header">
-      <a href="index.html" class="logo">farreru</a><div class="orn" aria-hidden="true"><img src="assets/deco/wave.svg" alt=""><span>ファレル：ポートフォリオ</span><img src="assets/deco/chevron.svg" alt=""></div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-      </button>
-<nav class="nav nav-responsive" id="navMenu"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#achievements">Achievements</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav>
-    </header>
-
-    <main class="projects-main">
-      <h1 class="projects-title">Projects</h1>
-
-      <div class="project-grid">
-
-        <!-- TUDULIST -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-10/ss-tudu-1.webp" class="project-card-img" loading="lazy" decoding="async" alt="TUDULIST"
-            data-images="assets/img/projects/projects-10/ss-tudu-1.webp,assets/img/projects/projects-10/ss-tudu-2.webp,assets/img/projects/projects-10/ss-tudu-3.webp,assets/img/projects/projects-10/ss-tudu-4.webp,assets/img/projects/projects-10/ss-tudu-5.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">TUDULIST</h3>
-            <p class="project-card-desc">A local Android-based To-Do List application
-              with dashboard and calendar view for task management.</p>
-            <span class="project-card-tech">Android Java, SQLite</span>
-          </div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Farreru home">farreru</a>
+    <button class="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html#about">About</a>
+      <a href="#projects" aria-current="page">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#achievements">Achievements</a>
+      <a href="index.html#skills">Skills</a>
+    </nav>
+    <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main" class="wrap">
+    <div id="projects" class="archive-title">
+      <h1>Projects</h1>
+      <img src="assets/deco/orbit.webp" width="3000" height="1740" fetchpriority="high" alt="">
+      <a href="index.html#projects">Back to portfolio</a>
+    </div>
+    <div class="archive">
+      <article id="tudulist">
+        <button class="preview" aria-label="View TUDULIST screenshots" data-images="ss-tudu-1.webp,ss-tudu-2.webp,ss-tudu-3.webp,ss-tudu-4.webp,ss-tudu-5.webp">
+          <img src="assets/img/projects/projects-10/ss-tudu-1.webp" width="717" height="1600" alt="" fetchpriority="high">
+          <span>View 5 screenshots</span>
+        </button>
+        <div>
+          <small>(01)</small>
+          <h2>TUDULIST</h2>
+          <p>An Android task manager that stores tasks on the device. Check the dashboard for today’s list or plan ahead in the calendar.</p>
+          <strong>Android Java, SQLite</strong>
         </div>
-
-        <!-- KantinMika -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-9/ss-kantinmika-1.webp" class="project-card-img" loading="lazy" decoding="async" alt="KantinMika"
-            data-images="assets/img/projects/projects-9/ss-kantinmika-1.webp,assets/img/projects/projects-9/ss-kantinmika-2.webp,assets/img/projects/projects-9/ss-kantinmika-3.webp,assets/img/projects/projects-9/ss-kantinmika-4.webp,assets/img/projects/projects-9/ss-kantinmika-5.webp,assets/img/projects/projects-9/ss-kantinmika-6.webp,assets/img/projects/projects-9/ss-kantinmika-7.webp,assets/img/projects/projects-9/ss-kantinmika-8.webp,assets/img/projects/projects-9/ss-kantinmika-9.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">KantinMika - Canteen Management App</h3>
-            <p class="project-card-desc">An Android-based canteen food ordering management application with multi-user
-              support (customer and tenant). Includes a QR code scanning feature.</p>
-            <span class="project-card-tech">Android Java, SQLite, MySQL, PHP REST API</span>
-          </div>
+      </article>
+      <article id="kantinmika">
+        <button class="preview" aria-label="View KantinMika screenshots" data-images="ss-kantinmika-1.webp,ss-kantinmika-2.webp,ss-kantinmika-3.webp,ss-kantinmika-4.webp,ss-kantinmika-5.webp,ss-kantinmika-6.webp,ss-kantinmika-7.webp,ss-kantinmika-8.webp,ss-kantinmika-9.webp">
+          <img src="assets/img/projects/projects-9/ss-kantinmika-1.webp" width="719" height="1600" alt="" loading="lazy">
+          <span>View 9 screenshots</span>
+        </button>
+        <div>
+          <small>(02)</small>
+          <h2>KantinMika</h2>
+          <p>Customers order food and vendors manage orders in the same canteen app. A QR scan connects the two sides.</p>
+          <strong>Android Java, SQLite, MySQL, PHP REST API</strong>
         </div>
-
-        <!-- Mobile E-Commerce Apps -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-1/ss-login.webp" class="project-card-img" loading="lazy" decoding="async" alt="Mobile E-Commerce Apps"
-            data-images="assets/img/projects/projects-1/ss-login.webp,assets/img/projects/projects-1/ss-register.webp,assets/img/projects/projects-1/ss-home.webp,assets/img/projects/projects-1/ss-search.webp,assets/img/projects/projects-1/ss-add.webp,assets/img/projects/projects-1/ss-profile.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Mobile E-Commerce Apps</h3>
-            <p class="project-card-desc">A full-featured mobile e-commerce application featuring secure user
-              authentication, product browsing with advanced search and filtering, dynamic cart management, and user
-              profile settings.</p>
-            <span class="project-card-tech">Flutter, Laravel</span>
-          </div>
+      </article>
+      <article id="ecommerce">
+        <button class="preview" aria-label="View Mobile e-commerce screenshots" data-images="ss-login.webp,ss-register.webp,ss-home.webp,ss-search.webp,ss-add.webp,ss-profile.webp">
+          <img src="assets/img/projects/projects-1/ss-login.webp" width="494" height="922" alt="" loading="lazy">
+          <span>View 6 screenshots</span>
+        </button>
+        <div>
+          <small>(03)</small>
+          <h2>Mobile e-commerce</h2>
+          <p>Shoppers can sign in, filter products, manage their cart and update their profile.</p>
+          <strong>Flutter, Laravel</strong>
         </div>
-
-        <!-- Financial Flow -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-7/ss-finance-1.webp" class="project-card-img" loading="lazy" decoding="async"
-            alt="Financial Flow Management App"
-            data-images="assets/img/projects/projects-7/ss-finance-1.webp,assets/img/projects/projects-7/ss-finance-2.webp,assets/img/projects/projects-7/ss-finance-3.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Financial Flow Management App</h3>
-            <p class="project-card-desc">A cross-platform mobile application developed to manage the financial flow of
-              my organization. Includes tracking income, expenses, and generating financial reports.</p>
-            <span class="project-card-tech">Flutter, Firebase</span>
-          </div>
+      </article>
+      <article id="finance">
+        <button class="preview" aria-label="View Financial flow screenshots" data-images="ss-finance-1.webp,ss-finance-2.webp,ss-finance-3.webp">
+          <img src="assets/img/projects/projects-7/ss-finance-1.webp" width="389" height="864" alt="" loading="lazy">
+          <span>View 3 screenshots</span>
+        </button>
+        <div>
+          <small>(04)</small>
+          <h2>Financial flow</h2>
+          <p>I built this app to track income and expenses for my organization and prepare financial reports.</p>
+          <strong>Flutter, Firebase</strong>
         </div>
-
-        <!-- Commute Tracker -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-8/ss-commute-tracker-1.webp" class="project-card-img" loading="lazy" decoding="async"
-            alt="Commute Tracker"
-            data-images="assets/img/projects/projects-8/ss-commute-tracker-1.webp,assets/img/projects/projects-8/ss-commute-tracker-2.webp,assets/img/projects/projects-8/ss-commute-tracker-3.webp,assets/img/projects/projects-8/ss-commute-tracker-4.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Commute Tracker</h3>
-            <p class="project-card-desc">An application to record, track, and analyze daily commutes. Designed
-              specifically to streamline everyday round-trip travel routines.</p>
-            <span class="project-card-tech">Flutter, Firebase</span>
-          </div>
+      </article>
+      <article id="commute">
+        <button class="preview" aria-label="View Commute Tracker screenshots" data-images="ss-commute-tracker-1.webp,ss-commute-tracker-2.webp,ss-commute-tracker-3.webp,ss-commute-tracker-4.webp">
+          <img src="assets/img/projects/projects-8/ss-commute-tracker-1.webp" width="717" height="1501" alt="" loading="lazy">
+          <span>View 4 screenshots</span>
+        </button>
+        <div>
+          <small>(05)</small>
+          <h2>Commute Tracker</h2>
+          <p>A mobile log for recording and comparing daily trips to and from work.</p>
+          <strong>Flutter, Firebase</strong>
         </div>
-
-        <!-- Hima Jukebox -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-6/ss-jukebox-3.webp" class="project-card-img" loading="lazy" decoding="async" alt="Hima Jukebox"
-            data-images="assets/img/projects/projects-6/ss-jukebox-3.webp,assets/img/projects/projects-6/ss-jukebox-1.webp,assets/img/projects/projects-6/ss-jukebox-2.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Hima Jukebox</h3>
-            <p class="project-card-desc">A Website designed for offering request music on the Secretariat, bringing
-              members together through shared playlists.</p>
-            <span class="project-card-tech">HTML5, TailwindCSS, Node.js, Socket.io</span>
-          </div>
+      </article>
+      <article id="jukebox">
+        <button class="preview" aria-label="View Hima Jukebox screenshots" data-images="ss-jukebox-3.webp,ss-jukebox-1.webp,ss-jukebox-2.webp">
+          <img src="assets/img/projects/projects-6/ss-jukebox-3.webp" width="1280" height="651" alt="" loading="lazy">
+          <span>View 3 screenshots</span>
+        </button>
+        <div>
+          <small>(06)</small>
+          <h2>Hima Jukebox</h2>
+          <p>Members can request songs from a browser and share a playlist at the student association office.</p>
+          <strong>HTML5, Tailwind CSS, Node.js, Socket.io</strong>
         </div>
-
-
-        <!-- Campaign Website -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-3/campagnewebsite-1.webp" class="project-card-img" loading="lazy" decoding="async"
-            alt="Campaign Website" data-images="assets/img/projects/projects-3/campagnewebsite-1.webp">
-          <div class="project-card-content">
-            <div class="project-card-header-flex">
-              <h3 class="project-card-title">Campaign Website</h3>
-              <a href="https://farreru55.github.io/no-3/" target="_blank" rel="noopener noreferrer"
-                class="project-card-demo">Demo ↗</a>
-            </div>
-            <p class="project-card-desc">A responsive campaign website designed to effectively communicate a specific
-              message and engage visitors focusing on accessibility and performance.</p>
-            <span class="project-card-tech">HTML5, CSS3, JavaScript</span>
-          </div>
+      </article>
+      <article id="campaign">
+        <button class="preview" aria-label="View Campaign website screenshots" data-images="campagnewebsite-1.webp">
+          <img src="assets/img/projects/projects-3/campagnewebsite-1.webp" width="1280" height="629" alt="" loading="lazy">
+          <span>View screenshot</span>
+        </button>
+        <div>
+          <small>(07)</small>
+          <h2>Campaign website</h2>
+          <p>A campaign site that adapts its layout to desktop and mobile screens.</p>
+          <strong>HTML5, CSS3, JavaScript</strong>
+          <a class="under" href="https://farreru55.github.io/no-3/" target="_blank" rel="noopener">Live demo ↗</a>
         </div>
-
-        <!-- Personal Dashboard -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-4/mydashboard.webp" class="project-card-img" loading="lazy" decoding="async" alt="Personal Dashboard"
-            data-images="assets/img/projects/projects-4/mydashboard.webp">
-          <div class="project-card-content">
-            <div class="project-card-header-flex">
-              <h3 class="project-card-title">Personal Dashboard</h3>
-              <a href="https://farreru55.github.io/mydashboard/" target="_blank" rel="noopener noreferrer"
-                class="project-card-demo">Demo ↗</a>
-            </div>
-            <p class="project-card-desc">A personalized dashboard application designed to streamline daily tasks and
-              information monitoring. Features data visualization widgets.</p>
-            <span class="project-card-tech">HTML5, TailwindCSS, JavaScript</span>
-          </div>
+      </article>
+      <article id="dashboard">
+        <button class="preview" aria-label="View Personal dashboard screenshots" data-images="mydashboard.webp">
+          <img src="assets/img/projects/projects-4/mydashboard.webp" width="1280" height="616" alt="" loading="lazy">
+          <span>View screenshot</span>
+        </button>
+        <div>
+          <small>(08)</small>
+          <h2>Personal dashboard</h2>
+          <p>A homepage for daily tasks with widgets that visualize data at a glance.</p>
+          <strong>HTML5, Tailwind CSS, JavaScript</strong>
+          <a class="under" href="https://farreru55.github.io/mydashboard/" target="_blank" rel="noopener">Live demo ↗</a>
         </div>
-
-        <!-- Figma Olicon -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-5/ss-figma-1.webp" class="project-card-img" loading="lazy" decoding="async"
-            alt="Figma Design for Olicon"
-            data-images="assets/img/projects/projects-5/ss-figma-1.webp,assets/img/projects/projects-5/ss-figma-2.webp,assets/img/projects/projects-5/ss-figma-3.webp,assets/img/projects/projects-5/ss-figma-4.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Figma Design for Olicon</h3>
-            <p class="project-card-desc">A complete UI/UX design and prototype for the Olicon (Indonesian National
-              Olympics) platform, created entirely in Figma focusing on user flow.</p>
-            <span class="project-card-tech">Figma</span>
-          </div>
+      </article>
+      <article id="olicon">
+        <button class="preview" aria-label="View Olicon screenshots" data-images="ss-figma-1.webp,ss-figma-2.webp,ss-figma-3.webp,ss-figma-4.webp">
+          <img src="assets/img/projects/projects-5/ss-figma-1.webp" width="1280" height="805" alt="" loading="lazy">
+          <span>View 4 screenshots</span>
+        </button>
+        <div>
+          <small>(09)</small>
+          <h2>Olicon</h2>
+          <p>An interactive interface prototype for the Indonesian National Olympics platform.</p>
+          <strong>Figma</strong>
         </div>
-
-        <!-- Portfolio NextJS -->
-        <div class="project-card">
-          <img src="assets/img/projects/projects-2/ss-porto.webp" class="project-card-img" loading="lazy" decoding="async" alt="Portfolio using NextJS"
-            data-images="assets/img/projects/projects-2/ss-porto.webp">
-          <div class="project-card-content">
-            <h3 class="project-card-title">Portfolio using NextJS</h3>
-            <p class="project-card-desc">A modern, high-performance personal portfolio website built focusing on SEO,
-              server-side rendering, and smooth page transitions.</p>
-            <span class="project-card-tech">Next.js, TypeScript</span>
-          </div>
+      </article>
+      <article id="nextjs">
+        <button class="preview" aria-label="View Next.js portfolio screenshots" data-images="ss-porto.webp">
+          <img src="assets/img/projects/projects-2/ss-porto.webp" width="1280" height="588" alt="" loading="lazy">
+          <span>View screenshot</span>
+        </button>
+        <div>
+          <small>(10)</small>
+          <h2>Next.js portfolio</h2>
+          <p>An earlier version of my portfolio with server-rendered pages and transitions between projects.</p>
+          <strong>Next.js, TypeScript</strong>
         </div>
-
+      </article>
+    </div>
+    <dialog aria-labelledby="gallery-title">
+      <div class="viewer">
+        <h2 id="gallery-title"></h2>
+        <button class="close" autofocus>Close ×</button>
+        <div class="frame">
+          <img alt="" width="1280" height="900">
+          <p role="status"></p>
+        </div>
+        <div class="controls">
+          <button class="prev" aria-label="Previous screenshot">←</button>
+          <span aria-live="polite"></span>
+          <button class="next" aria-label="Next screenshot">→</button>
+        </div>
       </div>
-
-    </main>
-
-    <footer class="footer">
-<div class="f-top"><b>LET’S<br>BUILD.</b><div class="f-art" aria-hidden="true"><img class="ring" src="assets/deco/badge.svg" alt=""><img class="arr" src="assets/deco/arrow.svg" alt=""></div></div>
-<div class="f-bot"><span>© Farrel Endra A.</span><span>ポートフォリオ</span><a href="#">Back to top ↑</a></div>
-</footer>
-  </div>
-
-  <!-- Carousel Modal -->
-  <div id="carouselModal" class="carousel-modal">
-    <span class="carousel-close" id="carouselClose">
-      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </span>
-    <button class="carousel-prev" id="carouselPrev">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"></polyline>
-      </svg>
-    </button>
-    <img class="carousel-content" id="carouselImg">
-    <button class="carousel-next" id="carouselNext">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="9 18 15 12 9 6"></polyline>
-      </svg>
-    </button>
-    <div class="carousel-counter" id="carouselCounter">1 / 1</div>
-  </div>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const modal = document.getElementById('carouselModal');
-      const modalImg = document.getElementById('carouselImg');
-      const closeBtn = document.getElementById('carouselClose');
-      const prevBtn = document.getElementById('carouselPrev');
-      const nextBtn = document.getElementById('carouselNext');
-      const counter = document.getElementById('carouselCounter');
-      const thumbnails = document.querySelectorAll('.project-card-img');
-
-      let currentImages = [];
-      let currentIndex = 0;
-
-      function updateModal() {
-        modalImg.src = currentImages[currentIndex];
-        counter.textContent = `${currentIndex + 1} / ${currentImages.length}`;
-
-        // Hide arrows if only 1 image
-        if (currentImages.length <= 1) {
-          prevBtn.style.display = 'none';
-          nextBtn.style.display = 'none';
-        } else {
-          prevBtn.style.display = 'block';
-          nextBtn.style.display = 'block';
-        }
-      }
-
-      thumbnails.forEach(img => {
-        img.addEventListener('click', function () {
-          const imagesAttr = this.getAttribute('data-images');
-          if (imagesAttr) {
-            currentImages = imagesAttr.split(',');
-            currentIndex = 0;
-            updateModal();
-            modal.classList.add('show');
-          }
-        });
-      });
-
-      closeBtn.addEventListener('click', () => {
-        modal.classList.remove('show');
-      });
-
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-          modal.classList.remove('show');
-        }
-      });
-
-      prevBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
-        updateModal();
-      });
-
-      nextBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
-        updateModal();
-      });
-
-      // Keyboard navigation
-      document.addEventListener('keydown', (e) => {
-        if (!modal.classList.contains('show')) return;
-        if (e.key === 'Escape') modal.classList.remove('show');
-        if (e.key === 'ArrowLeft' && currentImages.length > 1) {
-          currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
-          updateModal();
-        }
-        if (e.key === 'ArrowRight' && currentImages.length > 1) {
-          currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
-          updateModal();
-        }
-      });
-    });
-  </script>
-<script src="fx.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const menuToggle = document.getElementById('menuToggle');
-      const navMenu = document.getElementById('navMenu');
-      const navLinks = navMenu.querySelectorAll('a');
-
-      // Toggle menu on click
-      menuToggle.addEventListener('click', (e) => {
-        e.stopPropagation();
-        menuToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        document.body.classList.toggle('menu-open');
-      });
-
-      // Close menu when clicking on a link
-      navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          menuToggle.classList.remove('active');
-          navMenu.classList.remove('active');
-          document.body.classList.remove('menu-open');
-        });
-      });
-
-      // Close menu when clicking outside
-      document.addEventListener('click', (e) => {
-        if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
-          menuToggle.classList.remove('active');
-          navMenu.classList.remove('active');
-          document.body.classList.remove('menu-open');
-        }
-      });
-    });
-  </script>
+    </dialog>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <a class="email" href="mailto:farrelendra15@gmail.com">farrelendra15@gmail.com</a>
+      <div class="social">
+        <a href="https://linkedin.com/in/farrel-endra-asrory">LinkedIn</a>
+        <a href="https://instagram.com/farreru.riyal/">Instagram</a>
+        <a href="https://github.com/farreru55">GitHub</a>
+      </div>
+      <div class="credit">
+        <span>© Farrel Endra Asrory</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>
