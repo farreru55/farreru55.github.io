@@ -1,257 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Farrel Endra A. | Developer</title>
-
-  <!-- Inter Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- My CSS -->
-  <link rel="stylesheet" href="style.css" />
-<link href="https://fonts.googleapis.com/css2?family=DotGothic16&text=%E3%80%81%E3%81%93%E3%81%99%E3%81%A1%E3%81%A7%E3%81%AB%E3%81%AF%E3%82%93%E3%82%A1%E3%82%A9%E3%82%AA%E3%82%AF%E3%83%83%E3%83%87%E3%83%88%E3%83%91%E3%83%95%E3%83%99%E3%83%9B%E3%83%9D%E3%83%AA%E3%83%AB%E3%83%AC%E3%83%AD%E3%83%BC%EF%BC%9A&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="theme.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farrel Endra Asrory | Web &amp; Mobile Developer</title>
+  <meta name="description" content="Farrel Endra Asrory, Information Systems student at Dinamika University. Web and mobile projects, Linux, teaching and experience.">
+  <link rel="icon" type="image/svg+xml" href="assets/deco/orbit.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="fx.js" defer></script>
 </head>
-
-<body>
-  <div class="container">
-    <header class="header">
-      <a href="#" class="logo">farreru</a><div class="orn" aria-hidden="true"><img src="assets/deco/wave.svg" alt=""><span>ファレル：ポートフォリオ</span><img src="assets/deco/chevron.svg" alt=""></div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-        <span class="hamburger-bar"></span>
-      </button>
-      <nav class="nav nav-responsive" id="navMenu">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section id="about" class="hero section">
-<div class="poster">
-<div class="bar"><b>FARREL:<br>ENDRA</b><img class="ic" src="assets/deco/rings.svg" alt=""><small>Information Systems<br>Dinamika University</small><img class="ic" src="assets/deco/globe.svg" alt=""><small>(please) ask me about<br>web, mobile, Linux</small><em>(ASRORY)</em><b>DEV</b></div><i class="dash"></i>
-<div class="stage">
-<div class="shard s1"></div><div class="shard s2"></div><div class="shard s3"></div><div class="shard s4"></div>
-<img class="layer" data-depth="8" src="assets/deco/marmer.webp" alt="">
-<div class="photo" data-depth="4"><img src="assets/img/farreru-duo.webp" alt="Farrel Endra Asrory"></div>
-<div class="dots"></div>
-<img class="layer" data-depth="16" src="assets/deco/teknik.svg" alt="">
-<img class="emblem" data-depth="28" src="assets/deco/emblem.svg" alt="">
-</div><i class="dash"></i>
-<div class="bar"><b>BUILD:<br>TO SHIP</b><img class="ic wide" src="assets/deco/sound.svg" alt=""><small>come with me<br>[01] web [02] mobile</small><em>FOREVER to learn</em><small class="kata">ファレル：デベロッパー</small><b>✱ 2026</b></div>
-</div>
-<div class="intro"><div><p class="jp">こんにちは、ファレルです</p><h1 class="about-name">Farrel Endra Asrory</h1><p class="subtitle">Information Systems Student &amp; Developer</p></div>
-<div><p class="description">Information Systems student at Dinamika University with a focus on modern web architectures and Linux-based system administration.</p><p class="facts"><b>4.00</b> GPA <b>10</b> Projects</p>
-<div class="hero-links"><a href="mailto:farrelendra15@gmail.com" class="link">Email me ↗</a><a href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf" class="link">Download CV ↗</a></div></div></div>
-</section>
-
-      <section id="projects" class="section">
-        <h2>Projects</h2>
-        <div class="project-list">
-
-          <div class="project-item">
-            <div class="project-header">
-              <h3>KantinMika - Canteen Management App</h3>
-            </div>
-            <p>An Android-based canteen food ordering management application with multi-user support and QR code
-              scanning.</p>
-            <span class="tech">Android Java, SQLite, MySQL, PHP REST API</span>
-          </div>
-
-          <div class="project-item">
-            <div class="project-header">
-              <h3>Mobile E-Commerce Apps</h3>
-            </div>
-            <p>A mobile e-commerce app featuring user authentication, product browsing, and cart management.</p>
-            <span class="tech">Flutter, Laravel</span>
-          </div>
-
-          <div class="project-item">
-            <div class="project-header">
-              <h3>Financial Flow Management App</h3>
-            </div>
-            <p>A cross-platform mobile application to manage the financial flow of my organization.</p>
-            <span class="tech">Flutter, Firebase</span>
-          </div>
-
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap mast">
+    <a class="brand" href="index.html" aria-label="Farreru home">farreru</a>
+    <button class="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+    <nav id="navigation" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <section class="cover" aria-labelledby="name">
+      <div class="composition">
+        <svg class="trajectory" viewBox="0 0 1440 640" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">
+          <g opacity=".58">
+            <ellipse transform="rotate(-21 720 318)" cx="720" cy="318" rx="626" ry="175"/>
+            <ellipse transform="rotate(13 720 309)" cx="720" cy="309" rx="847" ry="151"/>
+            <circle cx="720" cy="294" r="258"/>
+          </g>
+          <circle cx="720" cy="294" r="268" stroke-dasharray="1 6" opacity=".65"/>
+          <path opacity=".38" d="M720 0v640M0 450h1440"/>
+          <path d="M709 36h22M709 552h22M714 21h12M714 567h12M76 184h16m-8-8v16m1220 232h16m-8-8v16"/>
+          <circle cx="1090" cy="43.74" r="13"/>
+          <g fill="currentColor" stroke="none">
+            <circle cx="1090" cy="43.74" r="8"/>
+            <circle cx="280" cy="595.5" r="5"/>
+            <g class="satellites">
+              <circle cx="512" cy="141.35" r="7"/>
+              <circle cx="889" cy="488.96" r="5"/>
+              <circle cx="975" cy="333.22" r="3.5"/>
+            </g>
+            <g class="satellites outer">
+              <circle cx="807" cy="40.5" r="5.5"/>
+              <circle cx="633" cy="547.5" r="3.5"/>
+            </g>
+          </g>
+        </svg>
+        <div class="edition">
+          <img src="assets/deco/portfolio.svg" width="174" height="24" lang="ja" alt="ポートフォリオ">
+          <span>Portfolio / 2026</span>
         </div>
-        <div class="view-all-projects-container">
-          <a href="projects.html" class="view-all-projects-link">View All Projects &rarr;</a>
+        <button class="motion" aria-label="Pause orbit animation" hidden>
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor" aria-hidden="true">
+            <circle cx="13" cy="13" r="12" fill="var(--paper)" stroke="currentColor"/>
+            <path class="pause" d="M9 8h2.5v10H9zm5.5 0H17v10h-2.5z"/>
+            <path class="play" d="M10 7.5v11l9-5.5z"/>
+          </svg>
+        </button>
+        <img class="planet" src="assets/deco/orbit.webp" width="3000" height="1740" fetchpriority="high" alt="">
+        <img class="letters" src="assets/deco/name.svg" width="1200" height="220" alt="">
+      </div>
+      <div class="wrap caption">
+        <div>
+          <h1 id="name">Farrel Endra Asrory</h1>
+          <p>Information Systems Student &amp; Developer</p>
         </div>
-      </section>
+        <a class="down" href="#about" aria-label="Scroll to profile">↓</a>
+        <div class="actions">
+          <a class="black" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+          <a class="under" href="assets/pdf/cv.pdf" download="Farrel_Endra_Asrory_CV.pdf">Download CV
+            <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 1v11m-4-4 4 4 4-4M2 12v4h14v-4"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
 
-      <section id="experience" class="section">
+    <section id="about" class="wrap profile">
+      <img src="assets/img/farreru-duo.webp" width="900" height="896" loading="lazy" alt="Farrel Endra Asrory">
+      <div>
+        <h2>About me</h2>
+        <p>I study Information Systems at Dinamika University. I build web and mobile apps, manage Linux servers and teach SQL in the lab.</p>
+        <a class="under" href="mailto:farrelendra15@gmail.com">Email me</a>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap selected">
+      <h2>Selected projects</h2>
+      <a class="work" href="projects.html#kantinmika">
+        <span class="number">01</span>
+        <div><h3>KantinMika</h3><p>Canteen ordering and QR scanning for customers and vendors.</p></div>
+        <small>Android Java, SQLite, MySQL, PHP REST API</small>
+      </a>
+      <a class="work" href="projects.html#ecommerce">
+        <span class="number">02</span>
+        <div><h3>Mobile e-commerce</h3><p>Product search, customer profiles and a shopping cart.</p></div>
+        <small>Flutter, Laravel</small>
+      </a>
+      <a class="work" href="projects.html#finance">
+        <span class="number">03</span>
+        <div><h3>Financial flow</h3><p>An app for tracking my organization’s income and expenses.</p></div>
+        <small>Flutter, Firebase</small>
+      </a>
+      <a class="black" href="projects.html">All 10 projects <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <div class="wrap resume">
+      <section id="experience">
         <h2>Experience</h2>
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>SQL Laboratory Teaching Assistant</h3>
-              <span class="date">Aug 2026 - Present</span>
-            </div>
-            <p class="company">Dinamika University</p>
-            <p class="experience-desc">Teach students hands-on MySQL query writing, covering joins, subqueries, stored
-              procedures, and other SQL topics.</p>
-          </div>
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Computer & Laptop Technician (Internship)</h3>
-              <span class="date">Jul 2023 - Dec 2023</span>
-            </div>
-            <p class="company">MEDIATAMA KOMPUTER</p>
-            <p class="experience-desc">Gained experience in troubleshooting hardware/software issues, managing
-              local network systems, and providing technical assistance.</p>
-          </div>
+        <div>
+          <article>
+            <small>Aug 2026 / Present</small>
+            <h3>SQL Laboratory Teaching Assistant</h3>
+            <strong>Dinamika University</strong>
+            <p>I help students write MySQL queries and practice joins, subqueries and stored procedures.</p>
+          </article>
+          <article>
+            <small>Jul 2023 / Dec 2023</small>
+            <h3>Computer &amp; Laptop Technician Intern</h3>
+            <strong>Mediatama Komputer</strong>
+            <p>I diagnosed hardware and software problems, maintained local networks and provided technical support.</p>
+          </article>
         </div>
       </section>
-
-      <section id="education" class="section">
+      <section id="education">
         <h2>Education</h2>
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Bachelor of Information Systems</h3>
-              <span class="date">2024 - Present</span>
-            </div>
-            <p class="company">Dinamika University</p>
-            <ul class="experience-desc">
-              <li>Maintaining 4.00 GPA while active in technical projects and leadership roles.</li>
-              <li>Relevant coursework: Software Engineering, Database Systems, Network Security.</li>
-            </ul>
-          </div>
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Computer & Network Engineering</h3>
-              <span class="date">2021 - 2024</span>
-            </div>
-            <p class="company">Tamansiswa Mojokerto Vocational High School</p>
-            <ul class="experience-desc">
-              <li>Ranked top 15 of 55+ participants in the provincial IT Network System Administration competition</li>
-              <li>Gained foundational IT skills through hands-on practice and industry internship.</li>
-            </ul>
-          </div>
+        <div>
+          <article>
+            <small>2024 / Present</small>
+            <h3>Bachelor of Information Systems</h3>
+            <strong>Dinamika University</strong>
+            <p>4.00 GPA. My coursework includes software engineering, database systems and network security.</p>
+          </article>
+          <article>
+            <small>2021 / 2024</small>
+            <h3>Computer &amp; Network Engineering</h3>
+            <strong>Tamansiswa Mojokerto Vocational High School</strong>
+            <p>I placed in the top 15 out of over 55 participants in the provincial IT Network System Administration competition.</p>
+          </article>
         </div>
       </section>
-
-      <section id="achievements" class="section">
+      <section id="achievements">
         <h2>Achievements</h2>
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Bronze Medal — International Paper Competition of Intergalactic 2026</h3>
-              <span class="date">2026</span>
-            </div>
-            <p class="company">University Student Category · Student Executive Board, Faculty of Mathematics and
-              Natural Sciences, Surabaya State University (UNESA)</p>
-            <p class="experience-desc">Awarded for the paper “Ignite the Future Through Youth Innovation and Sustainable
-              Global Collaboration.”</p>
-          </div>
-          <div class="experience-item">
-            <div class="experience-header">
-              <h3>Bronze Medal — International Essay Competition, FSB CUP 2026</h3>
-              <span class="date">2026</span>
-            </div>
-            <p class="company">Student Senate, Faculty of Letters and Culture, Gorontalo State University</p>
-            <p class="experience-desc">Recognized for outstanding achievement in the FSB CUP 2026 international essay
-              competition.</p>
-          </div>
+        <div>
+          <article>
+            <small>Bronze medal / 2026</small>
+            <h3>Intergalactic International Paper Competition</h3>
+            <strong>Student Executive Board, Faculty of Mathematics and Natural Sciences, Surabaya State University (UNESA)</strong>
+            <p>University student category, “Ignite the Future Through Youth Innovation and Sustainable Global Collaboration.”</p>
+          </article>
+          <article>
+            <small>Bronze medal / 2026</small>
+            <h3>FSB CUP International Essay Competition</h3>
+            <strong>Student Senate, Faculty of Letters and Culture, Gorontalo State University</strong>
+          </article>
         </div>
       </section>
-
-      <section id="skills" class="section">
+      <section id="skills">
         <h2>Skills</h2>
-        <div class="skills-content">
-          <div class="skill-category">
-            <strong>Frontend:</strong> HTML5, CSS3, JavaScript, jQuery, Bootstrap, TailwindCSS
-          </div>
-          <div class="skill-category">
-            <strong>Backend:</strong> Laravel, PHP
-          </div>
-          <div class="skill-category">
-            <strong>Mobile:</strong> Flutter, Android Java
-          </div>
-          <div class="skill-category">
-            <strong>Database:</strong> MySQL, PostgreSQL, SQLite, Firebase
-          </div>
-          <div class="skill-category">
-            <strong>Programming & Scripting:</strong> Python, Bash, Java, Rust
-          </div>
-          <div class="skill-category">
-            <strong>Tools:</strong> Git & GitHub, VS Code, Figma, Android Studio, Microsoft Office
-          </div>
-          <div class="skill-category">
-            <strong>Server & Devops:</strong> Linux, Docker (containerization & deployment), Advanced server
-            configuration
-          </div>
-        </div>
+        <dl>
+          <dt>Frontend</dt><dd>HTML5, CSS3, JavaScript, jQuery, Bootstrap, Tailwind CSS</dd>
+          <dt>Backend</dt><dd>Laravel, PHP</dd>
+          <dt>Mobile</dt><dd>Flutter, Android Java</dd>
+          <dt>Databases</dt><dd>MySQL, PostgreSQL, SQLite, Firebase</dd>
+          <dt>Programming &amp; scripting</dt><dd>Python, Bash, Java, Rust</dd>
+          <dt>Tools</dt><dd>Git, GitHub, VS Code, Figma, Android Studio, Microsoft Office</dd>
+          <dt>Servers &amp; DevOps</dt><dd>Linux server configuration, Docker deployment</dd>
+        </dl>
       </section>
-
-      <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p class="contact-desc">
-          I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions. Let's
-          build something great together.
-        </p>
-        <div class="contact-links">
-          <a href="mailto:farrelendra15@gmail.com" class="contact-link">Email ↗</a>
-          <a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer"
-            class="contact-link">LinkedIn ↗</a>
-          <a href="https://instagram.com/farreru.riyal/" class="contact-link">Instagram ↗</a>
-          <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub
-            ↗</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-<div class="f-top"><b>LET’S<br>BUILD.</b><div class="f-art" aria-hidden="true"><img class="ring" src="assets/deco/badge.svg" alt=""><img class="arr" src="assets/deco/arrow.svg" alt=""></div></div>
-<div class="f-bot"><span>© Farrel Endra A.</span><span>ポートフォリオ</span><a href="#">Back to top ↑</a></div>
-</footer>
-  </div>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const menuToggle = document.getElementById('menuToggle');
-      const navMenu = document.getElementById('navMenu');
-      const navLinks = navMenu.querySelectorAll('a');
-
-      // Toggle menu on click
-      menuToggle.addEventListener('click', (e) => {
-        e.stopPropagation();
-        menuToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        document.body.classList.toggle('menu-open');
-      });
-
-      // Close menu when clicking on a link
-      navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          menuToggle.classList.remove('active');
-          navMenu.classList.remove('active');
-          document.body.classList.remove('menu-open');
-        });
-      });
-
-      // Close menu when clicking outside
-      document.addEventListener('click', (e) => {
-        if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
-          menuToggle.classList.remove('active');
-          navMenu.classList.remove('active');
-          document.body.classList.remove('menu-open');
-        }
-      });
-    });
-  </script>
-<script src="fx.js"></script>
+    </div>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <a class="email" href="mailto:farrelendra15@gmail.com">farrelendra15@gmail.com</a>
+      <div class="social">
+        <a href="https://wa.me/+6285748807212" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://linkedin.com/in/farrel-endra-asrory" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/farreru.riyal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://github.com/farreru55" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="credit">
+        <span>© Farrel Endra Asrory</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>
