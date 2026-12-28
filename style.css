@@ -22,7 +22,10 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-padding-top: 24px; }
+html {
+  scroll-padding-top: 24px;
+  overscroll-behavior-y: none;
+}
 body {
   margin: 0;
   background: var(--paper);
